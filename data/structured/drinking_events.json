@@ -1,0 +1,3383 @@
+[
+    {
+        "event_id": "E0001",
+        "cat_id": "C001",
+        "timestamp": "2026-11-17T06:21:28+08:00",
+        "duration_sec": 19.86,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0002",
+        "cat_id": "C001",
+        "timestamp": "2026-11-17T06:44:40+08:00",
+        "duration_sec": 23.83,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0003",
+        "cat_id": "C001",
+        "timestamp": "2026-11-17T09:10:55+08:00",
+        "duration_sec": 17.73,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0004",
+        "cat_id": "C002",
+        "timestamp": "2026-11-17T09:44:48+08:00",
+        "duration_sec": 38.71,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0005",
+        "cat_id": "C002",
+        "timestamp": "2026-11-17T12:58:36+08:00",
+        "duration_sec": 26.2,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0006",
+        "cat_id": "C001",
+        "timestamp": "2026-11-17T16:53:03+08:00",
+        "duration_sec": 17.7,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0007",
+        "cat_id": "C001",
+        "timestamp": "2026-11-17T17:09:45+08:00",
+        "duration_sec": 26.39,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0008",
+        "cat_id": "C002",
+        "timestamp": "2026-11-17T20:06:36+08:00",
+        "duration_sec": 33.13,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0009",
+        "cat_id": "C002",
+        "timestamp": "2026-11-17T20:17:15+08:00",
+        "duration_sec": 25.77,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0010",
+        "cat_id": "C001",
+        "timestamp": "2026-11-17T20:32:26+08:00",
+        "duration_sec": 22.33,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0011",
+        "cat_id": "C001",
+        "timestamp": "2026-11-17T23:26:53+08:00",
+        "duration_sec": 18.6,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0012",
+        "cat_id": "C002",
+        "timestamp": "2026-11-18T00:42:09+08:00",
+        "duration_sec": 17.3,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0013",
+        "cat_id": "C003",
+        "timestamp": "2026-11-18T02:51:52+08:00",
+        "duration_sec": 30.72,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0014",
+        "cat_id": "C001",
+        "timestamp": "2026-11-18T06:48:00+08:00",
+        "duration_sec": 23.12,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0015",
+        "cat_id": "C001",
+        "timestamp": "2026-11-18T08:14:40+08:00",
+        "duration_sec": 22.58,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0016",
+        "cat_id": "C001",
+        "timestamp": "2026-11-18T12:30:34+08:00",
+        "duration_sec": 20.4,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0017",
+        "cat_id": "C003",
+        "timestamp": "2026-11-18T17:32:45+08:00",
+        "duration_sec": 8.24,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0018",
+        "cat_id": "C002",
+        "timestamp": "2026-11-18T18:18:44+08:00",
+        "duration_sec": 20.32,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0019",
+        "cat_id": "C001",
+        "timestamp": "2026-11-18T18:28:42+08:00",
+        "duration_sec": 23.45,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0020",
+        "cat_id": "C001",
+        "timestamp": "2026-11-18T18:56:26+08:00",
+        "duration_sec": 17.88,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0021",
+        "cat_id": "C003",
+        "timestamp": "2026-11-18T20:14:50+08:00",
+        "duration_sec": 19.54,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0022",
+        "cat_id": "C001",
+        "timestamp": "2026-11-18T20:26:48+08:00",
+        "duration_sec": 24.72,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0023",
+        "cat_id": "C002",
+        "timestamp": "2026-11-18T21:08:35+08:00",
+        "duration_sec": 36.16,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0024",
+        "cat_id": "C001",
+        "timestamp": "2026-11-19T00:06:05+08:00",
+        "duration_sec": 18.69,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0025",
+        "cat_id": "C003",
+        "timestamp": "2026-11-19T04:35:24+08:00",
+        "duration_sec": 27.53,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0026",
+        "cat_id": "C001",
+        "timestamp": "2026-11-19T06:29:41+08:00",
+        "duration_sec": 22.06,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0027",
+        "cat_id": "C003",
+        "timestamp": "2026-11-19T07:18:30+08:00",
+        "duration_sec": 23.19,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0028",
+        "cat_id": "C001",
+        "timestamp": "2026-11-19T07:55:17+08:00",
+        "duration_sec": 17.4,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0029",
+        "cat_id": "C003",
+        "timestamp": "2026-11-19T08:30:47+08:00",
+        "duration_sec": 18.02,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0030",
+        "cat_id": "C001",
+        "timestamp": "2026-11-19T10:25:48+08:00",
+        "duration_sec": 25.13,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0031",
+        "cat_id": "C001",
+        "timestamp": "2026-11-19T11:58:12+08:00",
+        "duration_sec": 20.26,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0032",
+        "cat_id": "C001",
+        "timestamp": "2026-11-19T12:43:09+08:00",
+        "duration_sec": 16.02,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0033",
+        "cat_id": "C001",
+        "timestamp": "2026-11-19T16:30:47+08:00",
+        "duration_sec": 25.45,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0034",
+        "cat_id": "C003",
+        "timestamp": "2026-11-19T16:51:23+08:00",
+        "duration_sec": 17.05,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0035",
+        "cat_id": "C002",
+        "timestamp": "2026-11-19T17:07:17+08:00",
+        "duration_sec": 23.52,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0036",
+        "cat_id": "C002",
+        "timestamp": "2026-11-19T17:10:16+08:00",
+        "duration_sec": 26.78,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0037",
+        "cat_id": "C003",
+        "timestamp": "2026-11-19T17:39:28+08:00",
+        "duration_sec": 9.2,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0038",
+        "cat_id": "C003",
+        "timestamp": "2026-11-19T18:15:31+08:00",
+        "duration_sec": 22.29,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0039",
+        "cat_id": "C003",
+        "timestamp": "2026-11-19T19:27:57+08:00",
+        "duration_sec": 5.46,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0040",
+        "cat_id": "C001",
+        "timestamp": "2026-11-19T20:02:14+08:00",
+        "duration_sec": 21.04,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0041",
+        "cat_id": "C002",
+        "timestamp": "2026-11-19T20:11:01+08:00",
+        "duration_sec": 30.35,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0042",
+        "cat_id": "C002",
+        "timestamp": "2026-11-19T21:05:52+08:00",
+        "duration_sec": 28.07,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0043",
+        "cat_id": "C003",
+        "timestamp": "2026-11-19T21:09:59+08:00",
+        "duration_sec": 24.01,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0044",
+        "cat_id": "C003",
+        "timestamp": "2026-11-19T21:47:14+08:00",
+        "duration_sec": 12.45,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0045",
+        "cat_id": "C002",
+        "timestamp": "2026-11-19T23:34:35+08:00",
+        "duration_sec": 27.52,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0046",
+        "cat_id": "C003",
+        "timestamp": "2026-11-20T01:50:23+08:00",
+        "duration_sec": 13.69,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0047",
+        "cat_id": "C003",
+        "timestamp": "2026-11-20T02:21:44+08:00",
+        "duration_sec": 24.98,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0048",
+        "cat_id": "C003",
+        "timestamp": "2026-11-20T02:27:20+08:00",
+        "duration_sec": 27.83,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0049",
+        "cat_id": "C002",
+        "timestamp": "2026-11-20T05:46:53+08:00",
+        "duration_sec": 24.98,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0050",
+        "cat_id": "C002",
+        "timestamp": "2026-11-20T06:40:11+08:00",
+        "duration_sec": 21.16,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0051",
+        "cat_id": "C002",
+        "timestamp": "2026-11-20T07:25:44+08:00",
+        "duration_sec": 26.04,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0052",
+        "cat_id": "C003",
+        "timestamp": "2026-11-20T07:32:31+08:00",
+        "duration_sec": 19.43,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0053",
+        "cat_id": "C003",
+        "timestamp": "2026-11-20T07:47:13+08:00",
+        "duration_sec": 14.27,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0054",
+        "cat_id": "C001",
+        "timestamp": "2026-11-20T08:48:34+08:00",
+        "duration_sec": 13.36,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0055",
+        "cat_id": "C002",
+        "timestamp": "2026-11-20T09:24:31+08:00",
+        "duration_sec": 28.17,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0056",
+        "cat_id": "C001",
+        "timestamp": "2026-11-20T12:44:16+08:00",
+        "duration_sec": 25.69,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0057",
+        "cat_id": "C002",
+        "timestamp": "2026-11-20T12:52:44+08:00",
+        "duration_sec": 21.03,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0058",
+        "cat_id": "C002",
+        "timestamp": "2026-11-20T17:34:34+08:00",
+        "duration_sec": 30.19,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0059",
+        "cat_id": "C003",
+        "timestamp": "2026-11-20T18:19:33+08:00",
+        "duration_sec": 5.99,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0060",
+        "cat_id": "C002",
+        "timestamp": "2026-11-20T18:28:08+08:00",
+        "duration_sec": 25.59,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0061",
+        "cat_id": "C002",
+        "timestamp": "2026-11-20T19:21:31+08:00",
+        "duration_sec": 26.79,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0062",
+        "cat_id": "C002",
+        "timestamp": "2026-11-20T19:32:46+08:00",
+        "duration_sec": 35.29,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0063",
+        "cat_id": "C003",
+        "timestamp": "2026-11-20T20:13:44+08:00",
+        "duration_sec": 16.76,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0064",
+        "cat_id": "C002",
+        "timestamp": "2026-11-20T20:51:47+08:00",
+        "duration_sec": 37.37,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0065",
+        "cat_id": "C001",
+        "timestamp": "2026-11-20T21:07:27+08:00",
+        "duration_sec": 17.25,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0066",
+        "cat_id": "C001",
+        "timestamp": "2026-11-20T21:29:41+08:00",
+        "duration_sec": 17.01,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0067",
+        "cat_id": "C002",
+        "timestamp": "2026-11-20T21:37:23+08:00",
+        "duration_sec": 38.52,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0068",
+        "cat_id": "C003",
+        "timestamp": "2026-11-20T22:26:42+08:00",
+        "duration_sec": 19.63,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0069",
+        "cat_id": "C001",
+        "timestamp": "2026-11-20T23:15:46+08:00",
+        "duration_sec": 20.11,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0070",
+        "cat_id": "C002",
+        "timestamp": "2026-11-20T23:59:22+08:00",
+        "duration_sec": 25.98,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0071",
+        "cat_id": "C003",
+        "timestamp": "2026-11-21T03:03:59+08:00",
+        "duration_sec": 6.82,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0072",
+        "cat_id": "C001",
+        "timestamp": "2026-11-21T05:10:35+08:00",
+        "duration_sec": 23.78,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0073",
+        "cat_id": "C003",
+        "timestamp": "2026-11-21T06:15:58+08:00",
+        "duration_sec": 23.13,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0074",
+        "cat_id": "C002",
+        "timestamp": "2026-11-21T06:28:31+08:00",
+        "duration_sec": 32.99,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0075",
+        "cat_id": "C002",
+        "timestamp": "2026-11-21T07:07:02+08:00",
+        "duration_sec": 24.49,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0076",
+        "cat_id": "C003",
+        "timestamp": "2026-11-21T07:07:05+08:00",
+        "duration_sec": 22.85,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0077",
+        "cat_id": "C002",
+        "timestamp": "2026-11-21T07:11:05+08:00",
+        "duration_sec": 32.0,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0078",
+        "cat_id": "C001",
+        "timestamp": "2026-11-21T08:32:31+08:00",
+        "duration_sec": 23.34,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0079",
+        "cat_id": "C001",
+        "timestamp": "2026-11-21T13:11:19+08:00",
+        "duration_sec": 23.1,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0080",
+        "cat_id": "C001",
+        "timestamp": "2026-11-21T13:28:46+08:00",
+        "duration_sec": 14.65,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0081",
+        "cat_id": "C001",
+        "timestamp": "2026-11-21T13:40:29+08:00",
+        "duration_sec": 26.19,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0082",
+        "cat_id": "C001",
+        "timestamp": "2026-11-21T16:32:28+08:00",
+        "duration_sec": 24.07,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0083",
+        "cat_id": "C001",
+        "timestamp": "2026-11-21T17:17:01+08:00",
+        "duration_sec": 15.12,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0084",
+        "cat_id": "C002",
+        "timestamp": "2026-11-21T18:02:20+08:00",
+        "duration_sec": 30.02,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0085",
+        "cat_id": "C003",
+        "timestamp": "2026-11-21T20:03:20+08:00",
+        "duration_sec": 16.69,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0086",
+        "cat_id": "C002",
+        "timestamp": "2026-11-21T21:20:16+08:00",
+        "duration_sec": 27.65,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0087",
+        "cat_id": "C003",
+        "timestamp": "2026-11-21T21:49:19+08:00",
+        "duration_sec": 19.01,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0088",
+        "cat_id": "C001",
+        "timestamp": "2026-11-21T21:59:34+08:00",
+        "duration_sec": 18.8,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0089",
+        "cat_id": "C002",
+        "timestamp": "2026-11-21T22:14:39+08:00",
+        "duration_sec": 21.95,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0090",
+        "cat_id": "C003",
+        "timestamp": "2026-11-22T04:52:45+08:00",
+        "duration_sec": 11.8,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0091",
+        "cat_id": "C002",
+        "timestamp": "2026-11-22T05:23:15+08:00",
+        "duration_sec": 26.65,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0092",
+        "cat_id": "C001",
+        "timestamp": "2026-11-22T05:39:40+08:00",
+        "duration_sec": 16.82,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0093",
+        "cat_id": "C002",
+        "timestamp": "2026-11-22T06:04:15+08:00",
+        "duration_sec": 24.65,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0094",
+        "cat_id": "C003",
+        "timestamp": "2026-11-22T06:25:47+08:00",
+        "duration_sec": 7.05,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0095",
+        "cat_id": "C002",
+        "timestamp": "2026-11-22T06:39:24+08:00",
+        "duration_sec": 21.54,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0096",
+        "cat_id": "C003",
+        "timestamp": "2026-11-22T06:45:14+08:00",
+        "duration_sec": 18.89,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0097",
+        "cat_id": "C003",
+        "timestamp": "2026-11-22T07:27:41+08:00",
+        "duration_sec": 14.07,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0098",
+        "cat_id": "C002",
+        "timestamp": "2026-11-22T08:13:33+08:00",
+        "duration_sec": 29.73,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0099",
+        "cat_id": "C002",
+        "timestamp": "2026-11-22T08:50:22+08:00",
+        "duration_sec": 22.83,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0100",
+        "cat_id": "C003",
+        "timestamp": "2026-11-22T08:57:41+08:00",
+        "duration_sec": 22.05,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0101",
+        "cat_id": "C003",
+        "timestamp": "2026-11-22T08:59:34+08:00",
+        "duration_sec": 13.05,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0102",
+        "cat_id": "C003",
+        "timestamp": "2026-11-22T12:03:24+08:00",
+        "duration_sec": 9.54,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0103",
+        "cat_id": "C003",
+        "timestamp": "2026-11-22T16:17:37+08:00",
+        "duration_sec": 26.79,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0104",
+        "cat_id": "C003",
+        "timestamp": "2026-11-22T17:55:08+08:00",
+        "duration_sec": 36.14,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0105",
+        "cat_id": "C003",
+        "timestamp": "2026-11-22T18:33:40+08:00",
+        "duration_sec": 8.59,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0106",
+        "cat_id": "C002",
+        "timestamp": "2026-11-22T19:01:46+08:00",
+        "duration_sec": 30.34,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0107",
+        "cat_id": "C001",
+        "timestamp": "2026-11-22T19:56:46+08:00",
+        "duration_sec": 21.73,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0108",
+        "cat_id": "C002",
+        "timestamp": "2026-11-22T20:22:35+08:00",
+        "duration_sec": 26.13,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0109",
+        "cat_id": "C002",
+        "timestamp": "2026-11-22T20:44:37+08:00",
+        "duration_sec": 12.99,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0110",
+        "cat_id": "C001",
+        "timestamp": "2026-11-22T21:58:13+08:00",
+        "duration_sec": 26.91,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0111",
+        "cat_id": "C002",
+        "timestamp": "2026-11-22T22:24:07+08:00",
+        "duration_sec": 37.53,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0112",
+        "cat_id": "C001",
+        "timestamp": "2026-11-23T05:04:49+08:00",
+        "duration_sec": 15.16,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0113",
+        "cat_id": "C002",
+        "timestamp": "2026-11-23T06:22:33+08:00",
+        "duration_sec": 37.88,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0114",
+        "cat_id": "C001",
+        "timestamp": "2026-11-23T06:22:35+08:00",
+        "duration_sec": 21.1,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0115",
+        "cat_id": "C001",
+        "timestamp": "2026-11-23T06:31:02+08:00",
+        "duration_sec": 18.73,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0116",
+        "cat_id": "C001",
+        "timestamp": "2026-11-23T07:00:56+08:00",
+        "duration_sec": 29.68,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0117",
+        "cat_id": "C003",
+        "timestamp": "2026-11-23T07:50:49+08:00",
+        "duration_sec": 40.48,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0118",
+        "cat_id": "C002",
+        "timestamp": "2026-11-23T07:52:01+08:00",
+        "duration_sec": 21.09,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0119",
+        "cat_id": "C001",
+        "timestamp": "2026-11-23T08:01:46+08:00",
+        "duration_sec": 23.43,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0120",
+        "cat_id": "C001",
+        "timestamp": "2026-11-23T09:53:05+08:00",
+        "duration_sec": 19.95,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0121",
+        "cat_id": "C002",
+        "timestamp": "2026-11-23T11:21:07+08:00",
+        "duration_sec": 30.48,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0122",
+        "cat_id": "C002",
+        "timestamp": "2026-11-23T13:27:31+08:00",
+        "duration_sec": 27.0,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0123",
+        "cat_id": "C002",
+        "timestamp": "2026-11-23T15:39:11+08:00",
+        "duration_sec": 29.74,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0124",
+        "cat_id": "C002",
+        "timestamp": "2026-11-23T17:04:27+08:00",
+        "duration_sec": 33.2,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0125",
+        "cat_id": "C002",
+        "timestamp": "2026-11-23T21:00:46+08:00",
+        "duration_sec": 22.8,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0126",
+        "cat_id": "C001",
+        "timestamp": "2026-11-23T21:13:53+08:00",
+        "duration_sec": 29.9,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0127",
+        "cat_id": "C002",
+        "timestamp": "2026-11-23T22:05:28+08:00",
+        "duration_sec": 28.04,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0128",
+        "cat_id": "C001",
+        "timestamp": "2026-11-23T23:09:53+08:00",
+        "duration_sec": 15.87,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0129",
+        "cat_id": "C003",
+        "timestamp": "2026-11-24T00:38:25+08:00",
+        "duration_sec": 4.73,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0130",
+        "cat_id": "C001",
+        "timestamp": "2026-11-24T05:01:40+08:00",
+        "duration_sec": 29.04,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0131",
+        "cat_id": "C003",
+        "timestamp": "2026-11-24T06:25:13+08:00",
+        "duration_sec": 5.26,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0132",
+        "cat_id": "C001",
+        "timestamp": "2026-11-24T06:51:48+08:00",
+        "duration_sec": 15.91,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0133",
+        "cat_id": "C001",
+        "timestamp": "2026-11-24T08:07:29+08:00",
+        "duration_sec": 19.58,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0134",
+        "cat_id": "C002",
+        "timestamp": "2026-11-24T11:17:38+08:00",
+        "duration_sec": 28.79,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0135",
+        "cat_id": "C002",
+        "timestamp": "2026-11-24T12:47:07+08:00",
+        "duration_sec": 23.55,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0136",
+        "cat_id": "C003",
+        "timestamp": "2026-11-24T12:58:57+08:00",
+        "duration_sec": 23.5,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0137",
+        "cat_id": "C003",
+        "timestamp": "2026-11-24T13:30:55+08:00",
+        "duration_sec": 18.76,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0138",
+        "cat_id": "C001",
+        "timestamp": "2026-11-24T14:55:41+08:00",
+        "duration_sec": 11.75,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0139",
+        "cat_id": "C002",
+        "timestamp": "2026-11-24T17:29:23+08:00",
+        "duration_sec": 26.3,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0140",
+        "cat_id": "C003",
+        "timestamp": "2026-11-24T19:07:04+08:00",
+        "duration_sec": 9.03,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0141",
+        "cat_id": "C002",
+        "timestamp": "2026-11-24T19:39:37+08:00",
+        "duration_sec": 36.22,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0142",
+        "cat_id": "C003",
+        "timestamp": "2026-11-24T19:42:01+08:00",
+        "duration_sec": 15.59,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0143",
+        "cat_id": "C001",
+        "timestamp": "2026-11-24T19:49:07+08:00",
+        "duration_sec": 26.58,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0144",
+        "cat_id": "C002",
+        "timestamp": "2026-11-24T19:49:12+08:00",
+        "duration_sec": 27.99,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0145",
+        "cat_id": "C002",
+        "timestamp": "2026-11-24T23:16:16+08:00",
+        "duration_sec": 27.79,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0146",
+        "cat_id": "C002",
+        "timestamp": "2026-11-25T00:53:19+08:00",
+        "duration_sec": 32.54,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0147",
+        "cat_id": "C003",
+        "timestamp": "2026-11-25T08:23:38+08:00",
+        "duration_sec": 17.68,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0148",
+        "cat_id": "C001",
+        "timestamp": "2026-11-25T09:55:25+08:00",
+        "duration_sec": 19.35,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0149",
+        "cat_id": "C002",
+        "timestamp": "2026-11-25T10:53:33+08:00",
+        "duration_sec": 35.89,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0150",
+        "cat_id": "C001",
+        "timestamp": "2026-11-25T11:00:57+08:00",
+        "duration_sec": 22.45,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0151",
+        "cat_id": "C002",
+        "timestamp": "2026-11-25T11:15:07+08:00",
+        "duration_sec": 25.51,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0152",
+        "cat_id": "C002",
+        "timestamp": "2026-11-25T14:43:54+08:00",
+        "duration_sec": 32.6,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0153",
+        "cat_id": "C001",
+        "timestamp": "2026-11-25T15:45:36+08:00",
+        "duration_sec": 11.26,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0154",
+        "cat_id": "C002",
+        "timestamp": "2026-11-25T15:45:39+08:00",
+        "duration_sec": 31.63,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0155",
+        "cat_id": "C002",
+        "timestamp": "2026-11-25T18:07:39+08:00",
+        "duration_sec": 30.04,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0156",
+        "cat_id": "C002",
+        "timestamp": "2026-11-25T18:10:07+08:00",
+        "duration_sec": 21.73,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0157",
+        "cat_id": "C002",
+        "timestamp": "2026-11-25T18:24:20+08:00",
+        "duration_sec": 32.94,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0158",
+        "cat_id": "C003",
+        "timestamp": "2026-11-25T19:09:13+08:00",
+        "duration_sec": 14.72,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0159",
+        "cat_id": "C001",
+        "timestamp": "2026-11-25T19:50:01+08:00",
+        "duration_sec": 14.68,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0160",
+        "cat_id": "C002",
+        "timestamp": "2026-11-25T19:56:51+08:00",
+        "duration_sec": 36.65,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0161",
+        "cat_id": "C001",
+        "timestamp": "2026-11-25T20:15:47+08:00",
+        "duration_sec": 28.03,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0162",
+        "cat_id": "C002",
+        "timestamp": "2026-11-25T21:44:44+08:00",
+        "duration_sec": 19.57,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0163",
+        "cat_id": "C002",
+        "timestamp": "2026-11-25T22:42:21+08:00",
+        "duration_sec": 33.22,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0164",
+        "cat_id": "C001",
+        "timestamp": "2026-11-25T22:44:48+08:00",
+        "duration_sec": 31.38,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0165",
+        "cat_id": "C001",
+        "timestamp": "2026-11-26T05:32:01+08:00",
+        "duration_sec": 21.33,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0166",
+        "cat_id": "C001",
+        "timestamp": "2026-11-26T06:09:17+08:00",
+        "duration_sec": 25.89,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0167",
+        "cat_id": "C001",
+        "timestamp": "2026-11-26T06:49:03+08:00",
+        "duration_sec": 20.67,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0168",
+        "cat_id": "C002",
+        "timestamp": "2026-11-26T08:51:32+08:00",
+        "duration_sec": 32.06,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0169",
+        "cat_id": "C001",
+        "timestamp": "2026-11-26T08:55:08+08:00",
+        "duration_sec": 30.64,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0170",
+        "cat_id": "C002",
+        "timestamp": "2026-11-26T10:26:41+08:00",
+        "duration_sec": 35.13,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0171",
+        "cat_id": "C002",
+        "timestamp": "2026-11-26T10:42:52+08:00",
+        "duration_sec": 30.91,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0172",
+        "cat_id": "C002",
+        "timestamp": "2026-11-26T12:10:56+08:00",
+        "duration_sec": 33.92,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0173",
+        "cat_id": "C003",
+        "timestamp": "2026-11-26T15:20:38+08:00",
+        "duration_sec": 25.46,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0174",
+        "cat_id": "C003",
+        "timestamp": "2026-11-26T16:45:59+08:00",
+        "duration_sec": 19.36,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0175",
+        "cat_id": "C002",
+        "timestamp": "2026-11-26T17:03:19+08:00",
+        "duration_sec": 28.22,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0176",
+        "cat_id": "C001",
+        "timestamp": "2026-11-26T17:21:08+08:00",
+        "duration_sec": 16.14,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0177",
+        "cat_id": "C002",
+        "timestamp": "2026-11-26T17:48:20+08:00",
+        "duration_sec": 32.19,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0178",
+        "cat_id": "C001",
+        "timestamp": "2026-11-26T18:48:23+08:00",
+        "duration_sec": 24.36,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0179",
+        "cat_id": "C003",
+        "timestamp": "2026-11-26T19:57:16+08:00",
+        "duration_sec": 16.19,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0180",
+        "cat_id": "C003",
+        "timestamp": "2026-11-26T20:13:18+08:00",
+        "duration_sec": 23.16,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0181",
+        "cat_id": "C002",
+        "timestamp": "2026-11-26T21:57:55+08:00",
+        "duration_sec": 22.84,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0182",
+        "cat_id": "C003",
+        "timestamp": "2026-11-26T22:19:12+08:00",
+        "duration_sec": 3.0,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0183",
+        "cat_id": "C002",
+        "timestamp": "2026-11-26T23:01:44+08:00",
+        "duration_sec": 22.27,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0184",
+        "cat_id": "C003",
+        "timestamp": "2026-11-26T23:26:59+08:00",
+        "duration_sec": 24.88,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0185",
+        "cat_id": "C002",
+        "timestamp": "2026-11-27T00:02:20+08:00",
+        "duration_sec": 24.13,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0186",
+        "cat_id": "C002",
+        "timestamp": "2026-11-27T03:56:08+08:00",
+        "duration_sec": 36.61,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0187",
+        "cat_id": "C002",
+        "timestamp": "2026-11-27T05:06:23+08:00",
+        "duration_sec": 26.82,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0188",
+        "cat_id": "C003",
+        "timestamp": "2026-11-27T05:25:11+08:00",
+        "duration_sec": 13.3,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0189",
+        "cat_id": "C001",
+        "timestamp": "2026-11-27T05:50:50+08:00",
+        "duration_sec": 24.4,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0190",
+        "cat_id": "C002",
+        "timestamp": "2026-11-27T06:56:09+08:00",
+        "duration_sec": 18.44,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0191",
+        "cat_id": "C002",
+        "timestamp": "2026-11-27T07:28:53+08:00",
+        "duration_sec": 30.6,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0192",
+        "cat_id": "C001",
+        "timestamp": "2026-11-27T09:55:31+08:00",
+        "duration_sec": 18.18,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0193",
+        "cat_id": "C003",
+        "timestamp": "2026-11-27T12:03:13+08:00",
+        "duration_sec": 6.02,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0194",
+        "cat_id": "C001",
+        "timestamp": "2026-11-27T16:56:24+08:00",
+        "duration_sec": 32.47,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0195",
+        "cat_id": "C002",
+        "timestamp": "2026-11-27T17:52:55+08:00",
+        "duration_sec": 35.91,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0196",
+        "cat_id": "C003",
+        "timestamp": "2026-11-27T19:48:20+08:00",
+        "duration_sec": 15.93,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0197",
+        "cat_id": "C001",
+        "timestamp": "2026-11-27T20:06:03+08:00",
+        "duration_sec": 16.44,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0198",
+        "cat_id": "C002",
+        "timestamp": "2026-11-27T20:14:08+08:00",
+        "duration_sec": 30.73,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0199",
+        "cat_id": "C002",
+        "timestamp": "2026-11-27T20:17:51+08:00",
+        "duration_sec": 36.72,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0200",
+        "cat_id": "C001",
+        "timestamp": "2026-11-27T23:19:48+08:00",
+        "duration_sec": 24.27,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0201",
+        "cat_id": "C003",
+        "timestamp": "2026-11-28T06:15:39+08:00",
+        "duration_sec": 23.29,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0202",
+        "cat_id": "C001",
+        "timestamp": "2026-11-28T06:26:28+08:00",
+        "duration_sec": 23.48,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0203",
+        "cat_id": "C001",
+        "timestamp": "2026-11-28T07:20:22+08:00",
+        "duration_sec": 23.64,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0204",
+        "cat_id": "C002",
+        "timestamp": "2026-11-28T08:14:44+08:00",
+        "duration_sec": 35.82,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0205",
+        "cat_id": "C001",
+        "timestamp": "2026-11-28T08:26:22+08:00",
+        "duration_sec": 26.32,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0206",
+        "cat_id": "C001",
+        "timestamp": "2026-11-28T08:47:56+08:00",
+        "duration_sec": 16.74,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0207",
+        "cat_id": "C002",
+        "timestamp": "2026-11-28T12:10:25+08:00",
+        "duration_sec": 35.45,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0208",
+        "cat_id": "C002",
+        "timestamp": "2026-11-28T13:13:53+08:00",
+        "duration_sec": 26.37,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0209",
+        "cat_id": "C001",
+        "timestamp": "2026-11-28T13:46:19+08:00",
+        "duration_sec": 24.91,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0210",
+        "cat_id": "C001",
+        "timestamp": "2026-11-28T15:45:37+08:00",
+        "duration_sec": 26.14,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0211",
+        "cat_id": "C002",
+        "timestamp": "2026-11-28T18:45:21+08:00",
+        "duration_sec": 31.59,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0212",
+        "cat_id": "C001",
+        "timestamp": "2026-11-28T19:02:12+08:00",
+        "duration_sec": 18.51,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0213",
+        "cat_id": "C002",
+        "timestamp": "2026-11-28T19:07:58+08:00",
+        "duration_sec": 37.48,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0214",
+        "cat_id": "C001",
+        "timestamp": "2026-11-28T20:29:39+08:00",
+        "duration_sec": 24.2,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0215",
+        "cat_id": "C002",
+        "timestamp": "2026-11-28T20:54:49+08:00",
+        "duration_sec": 32.2,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0216",
+        "cat_id": "C002",
+        "timestamp": "2026-11-28T23:01:30+08:00",
+        "duration_sec": 24.06,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0217",
+        "cat_id": "C003",
+        "timestamp": "2026-11-29T00:01:50+08:00",
+        "duration_sec": 12.46,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0218",
+        "cat_id": "C002",
+        "timestamp": "2026-11-29T00:05:26+08:00",
+        "duration_sec": 30.7,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0219",
+        "cat_id": "C002",
+        "timestamp": "2026-11-29T01:20:39+08:00",
+        "duration_sec": 26.59,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0220",
+        "cat_id": "C001",
+        "timestamp": "2026-11-29T05:31:36+08:00",
+        "duration_sec": 15.92,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0221",
+        "cat_id": "C002",
+        "timestamp": "2026-11-29T06:01:08+08:00",
+        "duration_sec": 38.63,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0222",
+        "cat_id": "C001",
+        "timestamp": "2026-11-29T06:57:57+08:00",
+        "duration_sec": 14.14,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0223",
+        "cat_id": "C001",
+        "timestamp": "2026-11-29T16:00:34+08:00",
+        "duration_sec": 18.74,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0224",
+        "cat_id": "C001",
+        "timestamp": "2026-11-29T17:26:46+08:00",
+        "duration_sec": 19.41,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0225",
+        "cat_id": "C002",
+        "timestamp": "2026-11-29T20:33:32+08:00",
+        "duration_sec": 15.42,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0226",
+        "cat_id": "C001",
+        "timestamp": "2026-11-29T22:05:15+08:00",
+        "duration_sec": 18.51,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0227",
+        "cat_id": "C002",
+        "timestamp": "2026-11-30T05:45:05+08:00",
+        "duration_sec": 28.09,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0228",
+        "cat_id": "C002",
+        "timestamp": "2026-11-30T06:02:49+08:00",
+        "duration_sec": 25.69,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0229",
+        "cat_id": "C001",
+        "timestamp": "2026-11-30T06:05:56+08:00",
+        "duration_sec": 21.24,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0230",
+        "cat_id": "C002",
+        "timestamp": "2026-11-30T07:28:39+08:00",
+        "duration_sec": 19.49,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0231",
+        "cat_id": "C002",
+        "timestamp": "2026-11-30T07:37:12+08:00",
+        "duration_sec": 14.08,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0232",
+        "cat_id": "C003",
+        "timestamp": "2026-11-30T07:48:39+08:00",
+        "duration_sec": 19.88,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0233",
+        "cat_id": "C001",
+        "timestamp": "2026-11-30T09:07:43+08:00",
+        "duration_sec": 16.71,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0234",
+        "cat_id": "C001",
+        "timestamp": "2026-11-30T09:31:18+08:00",
+        "duration_sec": 23.35,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0235",
+        "cat_id": "C001",
+        "timestamp": "2026-11-30T09:39:59+08:00",
+        "duration_sec": 26.22,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0236",
+        "cat_id": "C002",
+        "timestamp": "2026-11-30T12:55:23+08:00",
+        "duration_sec": 24.63,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0237",
+        "cat_id": "C001",
+        "timestamp": "2026-11-30T18:43:25+08:00",
+        "duration_sec": 29.38,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0238",
+        "cat_id": "C003",
+        "timestamp": "2026-11-30T21:07:00+08:00",
+        "duration_sec": 26.19,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0239",
+        "cat_id": "C003",
+        "timestamp": "2026-11-30T21:20:32+08:00",
+        "duration_sec": 16.33,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0240",
+        "cat_id": "C001",
+        "timestamp": "2026-11-30T21:49:45+08:00",
+        "duration_sec": 19.15,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0241",
+        "cat_id": "C001",
+        "timestamp": "2026-11-30T22:21:46+08:00",
+        "duration_sec": 18.28,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0242",
+        "cat_id": "C002",
+        "timestamp": "2026-11-30T23:51:08+08:00",
+        "duration_sec": 29.1,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0243",
+        "cat_id": "C002",
+        "timestamp": "2026-11-30T23:57:52+08:00",
+        "duration_sec": 28.01,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0244",
+        "cat_id": "C001",
+        "timestamp": "2026-12-01T01:14:14+08:00",
+        "duration_sec": 23.15,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0245",
+        "cat_id": "C002",
+        "timestamp": "2026-12-01T03:21:00+08:00",
+        "duration_sec": 23.2,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0246",
+        "cat_id": "C001",
+        "timestamp": "2026-12-01T05:39:59+08:00",
+        "duration_sec": 24.3,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0247",
+        "cat_id": "C003",
+        "timestamp": "2026-12-01T07:44:02+08:00",
+        "duration_sec": 29.4,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0248",
+        "cat_id": "C002",
+        "timestamp": "2026-12-01T08:27:33+08:00",
+        "duration_sec": 30.5,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0249",
+        "cat_id": "C002",
+        "timestamp": "2026-12-01T09:45:16+08:00",
+        "duration_sec": 23.43,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0250",
+        "cat_id": "C001",
+        "timestamp": "2026-12-01T11:00:18+08:00",
+        "duration_sec": 13.99,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0251",
+        "cat_id": "C002",
+        "timestamp": "2026-12-01T13:37:15+08:00",
+        "duration_sec": 21.1,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0252",
+        "cat_id": "C003",
+        "timestamp": "2026-12-01T18:14:36+08:00",
+        "duration_sec": 3.0,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0253",
+        "cat_id": "C003",
+        "timestamp": "2026-12-01T18:21:01+08:00",
+        "duration_sec": 29.38,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0254",
+        "cat_id": "C001",
+        "timestamp": "2026-12-01T18:37:05+08:00",
+        "duration_sec": 18.69,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0255",
+        "cat_id": "C002",
+        "timestamp": "2026-12-01T19:06:49+08:00",
+        "duration_sec": 22.01,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0256",
+        "cat_id": "C001",
+        "timestamp": "2026-12-01T19:32:06+08:00",
+        "duration_sec": 24.62,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0257",
+        "cat_id": "C003",
+        "timestamp": "2026-12-01T20:13:42+08:00",
+        "duration_sec": 19.6,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0258",
+        "cat_id": "C001",
+        "timestamp": "2026-12-01T20:25:17+08:00",
+        "duration_sec": 28.55,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0259",
+        "cat_id": "C001",
+        "timestamp": "2026-12-01T21:41:17+08:00",
+        "duration_sec": 10.45,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0260",
+        "cat_id": "C002",
+        "timestamp": "2026-12-01T21:46:38+08:00",
+        "duration_sec": 19.74,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0261",
+        "cat_id": "C003",
+        "timestamp": "2026-12-02T00:18:55+08:00",
+        "duration_sec": 22.82,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0262",
+        "cat_id": "C003",
+        "timestamp": "2026-12-02T00:52:45+08:00",
+        "duration_sec": 8.71,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0263",
+        "cat_id": "C002",
+        "timestamp": "2026-12-02T02:31:21+08:00",
+        "duration_sec": 23.73,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0264",
+        "cat_id": "C002",
+        "timestamp": "2026-12-02T05:27:37+08:00",
+        "duration_sec": 19.73,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0265",
+        "cat_id": "C001",
+        "timestamp": "2026-12-02T05:41:30+08:00",
+        "duration_sec": 18.15,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0266",
+        "cat_id": "C002",
+        "timestamp": "2026-12-02T07:53:05+08:00",
+        "duration_sec": 22.44,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0267",
+        "cat_id": "C003",
+        "timestamp": "2026-12-02T10:04:10+08:00",
+        "duration_sec": 5.59,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0268",
+        "cat_id": "C002",
+        "timestamp": "2026-12-02T11:31:10+08:00",
+        "duration_sec": 20.06,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0269",
+        "cat_id": "C002",
+        "timestamp": "2026-12-02T17:25:12+08:00",
+        "duration_sec": 29.79,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0270",
+        "cat_id": "C001",
+        "timestamp": "2026-12-02T17:58:48+08:00",
+        "duration_sec": 26.15,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0271",
+        "cat_id": "C002",
+        "timestamp": "2026-12-02T20:10:19+08:00",
+        "duration_sec": 27.39,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0272",
+        "cat_id": "C001",
+        "timestamp": "2026-12-02T20:14:03+08:00",
+        "duration_sec": 14.59,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0273",
+        "cat_id": "C001",
+        "timestamp": "2026-12-02T20:26:02+08:00",
+        "duration_sec": 27.45,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0274",
+        "cat_id": "C003",
+        "timestamp": "2026-12-02T21:26:12+08:00",
+        "duration_sec": 9.39,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0275",
+        "cat_id": "C001",
+        "timestamp": "2026-12-02T22:07:46+08:00",
+        "duration_sec": 25.75,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0276",
+        "cat_id": "C002",
+        "timestamp": "2026-12-02T22:41:05+08:00",
+        "duration_sec": 26.88,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0277",
+        "cat_id": "C001",
+        "timestamp": "2026-12-03T01:13:53+08:00",
+        "duration_sec": 16.8,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0278",
+        "cat_id": "C003",
+        "timestamp": "2026-12-03T04:42:43+08:00",
+        "duration_sec": 6.27,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0279",
+        "cat_id": "C001",
+        "timestamp": "2026-12-03T06:22:05+08:00",
+        "duration_sec": 12.85,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0280",
+        "cat_id": "C001",
+        "timestamp": "2026-12-03T06:27:30+08:00",
+        "duration_sec": 27.57,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0281",
+        "cat_id": "C001",
+        "timestamp": "2026-12-03T07:05:18+08:00",
+        "duration_sec": 22.35,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0282",
+        "cat_id": "C002",
+        "timestamp": "2026-12-03T08:13:11+08:00",
+        "duration_sec": 28.16,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0283",
+        "cat_id": "C002",
+        "timestamp": "2026-12-03T10:26:25+08:00",
+        "duration_sec": 38.1,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0284",
+        "cat_id": "C002",
+        "timestamp": "2026-12-03T10:47:35+08:00",
+        "duration_sec": 28.52,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0285",
+        "cat_id": "C001",
+        "timestamp": "2026-12-03T12:07:07+08:00",
+        "duration_sec": 23.74,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0286",
+        "cat_id": "C003",
+        "timestamp": "2026-12-03T16:30:09+08:00",
+        "duration_sec": 13.07,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0287",
+        "cat_id": "C002",
+        "timestamp": "2026-12-03T16:54:48+08:00",
+        "duration_sec": 24.54,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0288",
+        "cat_id": "C001",
+        "timestamp": "2026-12-03T17:52:34+08:00",
+        "duration_sec": 24.14,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0289",
+        "cat_id": "C003",
+        "timestamp": "2026-12-03T17:56:36+08:00",
+        "duration_sec": 3.0,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0290",
+        "cat_id": "C001",
+        "timestamp": "2026-12-03T18:15:38+08:00",
+        "duration_sec": 14.62,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0291",
+        "cat_id": "C002",
+        "timestamp": "2026-12-03T20:01:35+08:00",
+        "duration_sec": 37.31,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0292",
+        "cat_id": "C002",
+        "timestamp": "2026-12-03T21:48:55+08:00",
+        "duration_sec": 28.41,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0293",
+        "cat_id": "C001",
+        "timestamp": "2026-12-03T22:32:18+08:00",
+        "duration_sec": 23.81,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0294",
+        "cat_id": "C002",
+        "timestamp": "2026-12-03T23:19:29+08:00",
+        "duration_sec": 24.7,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0295",
+        "cat_id": "C001",
+        "timestamp": "2026-12-03T23:35:27+08:00",
+        "duration_sec": 19.33,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0296",
+        "cat_id": "C002",
+        "timestamp": "2026-12-04T06:30:43+08:00",
+        "duration_sec": 37.9,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0297",
+        "cat_id": "C002",
+        "timestamp": "2026-12-04T07:31:49+08:00",
+        "duration_sec": 27.16,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0298",
+        "cat_id": "C002",
+        "timestamp": "2026-12-04T07:46:33+08:00",
+        "duration_sec": 28.05,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0299",
+        "cat_id": "C001",
+        "timestamp": "2026-12-04T11:28:28+08:00",
+        "duration_sec": 19.71,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0300",
+        "cat_id": "C001",
+        "timestamp": "2026-12-04T16:21:33+08:00",
+        "duration_sec": 27.53,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0301",
+        "cat_id": "C002",
+        "timestamp": "2026-12-04T16:58:00+08:00",
+        "duration_sec": 29.7,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0302",
+        "cat_id": "C002",
+        "timestamp": "2026-12-04T17:06:40+08:00",
+        "duration_sec": 31.43,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0303",
+        "cat_id": "C001",
+        "timestamp": "2026-12-04T17:31:21+08:00",
+        "duration_sec": 16.29,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0304",
+        "cat_id": "C001",
+        "timestamp": "2026-12-04T18:35:39+08:00",
+        "duration_sec": 19.96,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0305",
+        "cat_id": "C002",
+        "timestamp": "2026-12-04T18:54:33+08:00",
+        "duration_sec": 23.86,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0306",
+        "cat_id": "C002",
+        "timestamp": "2026-12-04T19:09:51+08:00",
+        "duration_sec": 26.15,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0307",
+        "cat_id": "C001",
+        "timestamp": "2026-12-04T19:20:32+08:00",
+        "duration_sec": 25.1,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0308",
+        "cat_id": "C001",
+        "timestamp": "2026-12-04T19:33:53+08:00",
+        "duration_sec": 23.12,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0309",
+        "cat_id": "C002",
+        "timestamp": "2026-12-04T22:50:23+08:00",
+        "duration_sec": 36.68,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0310",
+        "cat_id": "C001",
+        "timestamp": "2026-12-05T00:26:49+08:00",
+        "duration_sec": 12.84,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0311",
+        "cat_id": "C001",
+        "timestamp": "2026-12-05T02:04:16+08:00",
+        "duration_sec": 27.43,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0312",
+        "cat_id": "C001",
+        "timestamp": "2026-12-05T05:30:21+08:00",
+        "duration_sec": 18.4,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0313",
+        "cat_id": "C001",
+        "timestamp": "2026-12-05T06:43:18+08:00",
+        "duration_sec": 24.27,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0314",
+        "cat_id": "C003",
+        "timestamp": "2026-12-05T07:56:51+08:00",
+        "duration_sec": 28.35,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0315",
+        "cat_id": "C002",
+        "timestamp": "2026-12-05T08:52:52+08:00",
+        "duration_sec": 28.43,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0316",
+        "cat_id": "C001",
+        "timestamp": "2026-12-05T09:42:09+08:00",
+        "duration_sec": 14.52,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0317",
+        "cat_id": "C003",
+        "timestamp": "2026-12-05T12:35:56+08:00",
+        "duration_sec": 4.25,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0318",
+        "cat_id": "C001",
+        "timestamp": "2026-12-05T18:08:42+08:00",
+        "duration_sec": 19.2,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0319",
+        "cat_id": "C003",
+        "timestamp": "2026-12-05T20:47:14+08:00",
+        "duration_sec": 17.73,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0320",
+        "cat_id": "C003",
+        "timestamp": "2026-12-05T21:07:15+08:00",
+        "duration_sec": 11.59,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0321",
+        "cat_id": "C001",
+        "timestamp": "2026-12-05T23:26:46+08:00",
+        "duration_sec": 19.28,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0322",
+        "cat_id": "C002",
+        "timestamp": "2026-12-06T06:29:20+08:00",
+        "duration_sec": 25.64,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0323",
+        "cat_id": "C002",
+        "timestamp": "2026-12-06T06:37:40+08:00",
+        "duration_sec": 33.53,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0324",
+        "cat_id": "C001",
+        "timestamp": "2026-12-06T06:42:09+08:00",
+        "duration_sec": 23.72,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0325",
+        "cat_id": "C002",
+        "timestamp": "2026-12-06T08:43:52+08:00",
+        "duration_sec": 28.81,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0326",
+        "cat_id": "C002",
+        "timestamp": "2026-12-06T09:07:25+08:00",
+        "duration_sec": 33.78,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0327",
+        "cat_id": "C002",
+        "timestamp": "2026-12-06T14:30:27+08:00",
+        "duration_sec": 25.17,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0328",
+        "cat_id": "C002",
+        "timestamp": "2026-12-06T14:55:12+08:00",
+        "duration_sec": 32.19,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0329",
+        "cat_id": "C002",
+        "timestamp": "2026-12-06T17:08:02+08:00",
+        "duration_sec": 26.25,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0330",
+        "cat_id": "C003",
+        "timestamp": "2026-12-06T18:51:20+08:00",
+        "duration_sec": 3.58,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0331",
+        "cat_id": "C002",
+        "timestamp": "2026-12-06T19:13:50+08:00",
+        "duration_sec": 19.3,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0332",
+        "cat_id": "C002",
+        "timestamp": "2026-12-06T20:30:28+08:00",
+        "duration_sec": 13.88,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0333",
+        "cat_id": "C002",
+        "timestamp": "2026-12-06T22:11:24+08:00",
+        "duration_sec": 19.94,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0334",
+        "cat_id": "C002",
+        "timestamp": "2026-12-06T23:43:36+08:00",
+        "duration_sec": 24.88,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0335",
+        "cat_id": "C001",
+        "timestamp": "2026-12-06T23:57:33+08:00",
+        "duration_sec": 26.49,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0336",
+        "cat_id": "C002",
+        "timestamp": "2026-12-07T01:18:56+08:00",
+        "duration_sec": 25.19,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0337",
+        "cat_id": "C002",
+        "timestamp": "2026-12-07T03:10:58+08:00",
+        "duration_sec": 23.58,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0338",
+        "cat_id": "C002",
+        "timestamp": "2026-12-07T05:16:03+08:00",
+        "duration_sec": 18.09,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0339",
+        "cat_id": "C001",
+        "timestamp": "2026-12-07T06:14:54+08:00",
+        "duration_sec": 20.19,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0340",
+        "cat_id": "C002",
+        "timestamp": "2026-12-07T06:43:32+08:00",
+        "duration_sec": 37.32,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0341",
+        "cat_id": "C001",
+        "timestamp": "2026-12-07T07:11:17+08:00",
+        "duration_sec": 24.26,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0342",
+        "cat_id": "C001",
+        "timestamp": "2026-12-07T11:28:28+08:00",
+        "duration_sec": 22.66,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0343",
+        "cat_id": "C003",
+        "timestamp": "2026-12-07T14:19:50+08:00",
+        "duration_sec": 12.77,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0344",
+        "cat_id": "C002",
+        "timestamp": "2026-12-07T16:42:23+08:00",
+        "duration_sec": 22.8,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0345",
+        "cat_id": "C001",
+        "timestamp": "2026-12-07T16:43:29+08:00",
+        "duration_sec": 19.31,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0346",
+        "cat_id": "C002",
+        "timestamp": "2026-12-07T18:32:18+08:00",
+        "duration_sec": 27.81,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0347",
+        "cat_id": "C003",
+        "timestamp": "2026-12-07T21:41:29+08:00",
+        "duration_sec": 13.31,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0348",
+        "cat_id": "C003",
+        "timestamp": "2026-12-07T22:15:39+08:00",
+        "duration_sec": 25.26,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0349",
+        "cat_id": "C002",
+        "timestamp": "2026-12-07T23:28:57+08:00",
+        "duration_sec": 22.69,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0350",
+        "cat_id": "C002",
+        "timestamp": "2026-12-08T03:08:11+08:00",
+        "duration_sec": 24.08,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0351",
+        "cat_id": "C001",
+        "timestamp": "2026-12-08T06:00:20+08:00",
+        "duration_sec": 22.26,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0352",
+        "cat_id": "C003",
+        "timestamp": "2026-12-08T06:12:26+08:00",
+        "duration_sec": 19.91,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0353",
+        "cat_id": "C002",
+        "timestamp": "2026-12-08T07:16:58+08:00",
+        "duration_sec": 28.08,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0354",
+        "cat_id": "C002",
+        "timestamp": "2026-12-08T07:33:02+08:00",
+        "duration_sec": 16.85,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0355",
+        "cat_id": "C002",
+        "timestamp": "2026-12-08T10:06:05+08:00",
+        "duration_sec": 14.8,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0356",
+        "cat_id": "C001",
+        "timestamp": "2026-12-08T10:59:55+08:00",
+        "duration_sec": 17.56,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0357",
+        "cat_id": "C002",
+        "timestamp": "2026-12-08T12:51:23+08:00",
+        "duration_sec": 8.11,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0358",
+        "cat_id": "C001",
+        "timestamp": "2026-12-08T13:31:46+08:00",
+        "duration_sec": 23.93,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0359",
+        "cat_id": "C003",
+        "timestamp": "2026-12-08T14:16:16+08:00",
+        "duration_sec": 24.37,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0360",
+        "cat_id": "C001",
+        "timestamp": "2026-12-08T14:25:54+08:00",
+        "duration_sec": 32.18,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0361",
+        "cat_id": "C002",
+        "timestamp": "2026-12-08T14:39:56+08:00",
+        "duration_sec": 28.92,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0362",
+        "cat_id": "C002",
+        "timestamp": "2026-12-08T15:23:32+08:00",
+        "duration_sec": 27.49,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0363",
+        "cat_id": "C001",
+        "timestamp": "2026-12-08T15:52:20+08:00",
+        "duration_sec": 16.96,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0364",
+        "cat_id": "C002",
+        "timestamp": "2026-12-08T17:05:02+08:00",
+        "duration_sec": 21.28,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0365",
+        "cat_id": "C002",
+        "timestamp": "2026-12-08T19:43:26+08:00",
+        "duration_sec": 18.79,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0366",
+        "cat_id": "C001",
+        "timestamp": "2026-12-08T20:23:20+08:00",
+        "duration_sec": 18.23,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0367",
+        "cat_id": "C002",
+        "timestamp": "2026-12-08T23:26:42+08:00",
+        "duration_sec": 27.06,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0368",
+        "cat_id": "C003",
+        "timestamp": "2026-12-09T00:37:30+08:00",
+        "duration_sec": 11.71,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0369",
+        "cat_id": "C002",
+        "timestamp": "2026-12-09T03:44:35+08:00",
+        "duration_sec": 20.78,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0370",
+        "cat_id": "C002",
+        "timestamp": "2026-12-09T05:35:29+08:00",
+        "duration_sec": 19.2,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0371",
+        "cat_id": "C002",
+        "timestamp": "2026-12-09T06:42:56+08:00",
+        "duration_sec": 28.7,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0372",
+        "cat_id": "C002",
+        "timestamp": "2026-12-09T08:11:39+08:00",
+        "duration_sec": 27.11,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0373",
+        "cat_id": "C003",
+        "timestamp": "2026-12-09T09:50:31+08:00",
+        "duration_sec": 13.52,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0374",
+        "cat_id": "C002",
+        "timestamp": "2026-12-09T11:37:56+08:00",
+        "duration_sec": 38.14,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0375",
+        "cat_id": "C003",
+        "timestamp": "2026-12-09T11:44:06+08:00",
+        "duration_sec": 11.86,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0376",
+        "cat_id": "C002",
+        "timestamp": "2026-12-09T11:48:13+08:00",
+        "duration_sec": 19.3,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0377",
+        "cat_id": "C003",
+        "timestamp": "2026-12-09T12:19:23+08:00",
+        "duration_sec": 30.6,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0378",
+        "cat_id": "C002",
+        "timestamp": "2026-12-09T13:30:28+08:00",
+        "duration_sec": 7.04,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0379",
+        "cat_id": "C002",
+        "timestamp": "2026-12-09T14:56:26+08:00",
+        "duration_sec": 26.19,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0380",
+        "cat_id": "C001",
+        "timestamp": "2026-12-09T17:52:28+08:00",
+        "duration_sec": 14.73,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0381",
+        "cat_id": "C001",
+        "timestamp": "2026-12-09T18:31:38+08:00",
+        "duration_sec": 23.31,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0382",
+        "cat_id": "C002",
+        "timestamp": "2026-12-09T19:07:32+08:00",
+        "duration_sec": 24.94,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0383",
+        "cat_id": "C001",
+        "timestamp": "2026-12-09T19:27:52+08:00",
+        "duration_sec": 16.22,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0384",
+        "cat_id": "C001",
+        "timestamp": "2026-12-09T19:48:26+08:00",
+        "duration_sec": 25.57,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0385",
+        "cat_id": "C001",
+        "timestamp": "2026-12-09T21:30:43+08:00",
+        "duration_sec": 20.74,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0386",
+        "cat_id": "C003",
+        "timestamp": "2026-12-10T00:04:27+08:00",
+        "duration_sec": 26.98,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0387",
+        "cat_id": "C003",
+        "timestamp": "2026-12-10T01:21:26+08:00",
+        "duration_sec": 35.71,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0388",
+        "cat_id": "C001",
+        "timestamp": "2026-12-10T02:54:14+08:00",
+        "duration_sec": 25.57,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0389",
+        "cat_id": "C001",
+        "timestamp": "2026-12-10T04:13:33+08:00",
+        "duration_sec": 19.11,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0390",
+        "cat_id": "C003",
+        "timestamp": "2026-12-10T06:47:20+08:00",
+        "duration_sec": 21.47,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0391",
+        "cat_id": "C002",
+        "timestamp": "2026-12-10T08:26:39+08:00",
+        "duration_sec": 24.78,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0392",
+        "cat_id": "C001",
+        "timestamp": "2026-12-10T09:57:02+08:00",
+        "duration_sec": 24.24,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0393",
+        "cat_id": "C002",
+        "timestamp": "2026-12-10T12:31:12+08:00",
+        "duration_sec": 16.51,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0394",
+        "cat_id": "C001",
+        "timestamp": "2026-12-10T13:52:59+08:00",
+        "duration_sec": 19.88,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0395",
+        "cat_id": "C002",
+        "timestamp": "2026-12-10T17:11:51+08:00",
+        "duration_sec": 33.03,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0396",
+        "cat_id": "C003",
+        "timestamp": "2026-12-10T17:16:55+08:00",
+        "duration_sec": 20.43,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0397",
+        "cat_id": "C002",
+        "timestamp": "2026-12-10T18:44:46+08:00",
+        "duration_sec": 27.29,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0398",
+        "cat_id": "C001",
+        "timestamp": "2026-12-10T18:45:42+08:00",
+        "duration_sec": 16.83,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0399",
+        "cat_id": "C002",
+        "timestamp": "2026-12-10T20:22:30+08:00",
+        "duration_sec": 26.99,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0400",
+        "cat_id": "C001",
+        "timestamp": "2026-12-10T20:44:44+08:00",
+        "duration_sec": 24.23,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0401",
+        "cat_id": "C001",
+        "timestamp": "2026-12-10T21:26:49+08:00",
+        "duration_sec": 18.82,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0402",
+        "cat_id": "C002",
+        "timestamp": "2026-12-10T22:42:22+08:00",
+        "duration_sec": 30.01,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0403",
+        "cat_id": "C001",
+        "timestamp": "2026-12-10T23:14:24+08:00",
+        "duration_sec": 23.21,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0404",
+        "cat_id": "C002",
+        "timestamp": "2026-12-11T07:14:18+08:00",
+        "duration_sec": 25.66,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0405",
+        "cat_id": "C001",
+        "timestamp": "2026-12-11T07:32:53+08:00",
+        "duration_sec": 20.45,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0406",
+        "cat_id": "C003",
+        "timestamp": "2026-12-11T07:47:30+08:00",
+        "duration_sec": 30.72,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0407",
+        "cat_id": "C002",
+        "timestamp": "2026-12-11T08:19:31+08:00",
+        "duration_sec": 33.93,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0408",
+        "cat_id": "C001",
+        "timestamp": "2026-12-11T08:42:35+08:00",
+        "duration_sec": 34.75,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0409",
+        "cat_id": "C002",
+        "timestamp": "2026-12-11T09:47:28+08:00",
+        "duration_sec": 18.84,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0410",
+        "cat_id": "C003",
+        "timestamp": "2026-12-11T11:00:55+08:00",
+        "duration_sec": 12.72,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0411",
+        "cat_id": "C002",
+        "timestamp": "2026-12-11T19:10:42+08:00",
+        "duration_sec": 24.38,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0412",
+        "cat_id": "C003",
+        "timestamp": "2026-12-11T20:09:26+08:00",
+        "duration_sec": 17.44,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0413",
+        "cat_id": "C001",
+        "timestamp": "2026-12-11T20:31:20+08:00",
+        "duration_sec": 16.8,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0414",
+        "cat_id": "C003",
+        "timestamp": "2026-12-11T20:51:23+08:00",
+        "duration_sec": 22.52,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0415",
+        "cat_id": "C001",
+        "timestamp": "2026-12-11T21:36:40+08:00",
+        "duration_sec": 19.33,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0416",
+        "cat_id": "C002",
+        "timestamp": "2026-12-11T22:48:09+08:00",
+        "duration_sec": 36.27,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0417",
+        "cat_id": "C003",
+        "timestamp": "2026-12-11T23:58:15+08:00",
+        "duration_sec": 18.12,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0418",
+        "cat_id": "C001",
+        "timestamp": "2026-12-12T03:21:12+08:00",
+        "duration_sec": 30.34,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0419",
+        "cat_id": "C002",
+        "timestamp": "2026-12-12T05:00:26+08:00",
+        "duration_sec": 23.95,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0420",
+        "cat_id": "C003",
+        "timestamp": "2026-12-12T06:42:40+08:00",
+        "duration_sec": 18.91,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0421",
+        "cat_id": "C002",
+        "timestamp": "2026-12-12T07:20:21+08:00",
+        "duration_sec": 19.76,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0422",
+        "cat_id": "C003",
+        "timestamp": "2026-12-12T09:18:43+08:00",
+        "duration_sec": 25.38,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0423",
+        "cat_id": "C002",
+        "timestamp": "2026-12-12T09:54:14+08:00",
+        "duration_sec": 28.53,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0424",
+        "cat_id": "C001",
+        "timestamp": "2026-12-12T11:53:57+08:00",
+        "duration_sec": 28.06,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0425",
+        "cat_id": "C002",
+        "timestamp": "2026-12-12T12:20:23+08:00",
+        "duration_sec": 25.14,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0426",
+        "cat_id": "C001",
+        "timestamp": "2026-12-12T12:57:38+08:00",
+        "duration_sec": 23.6,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0427",
+        "cat_id": "C001",
+        "timestamp": "2026-12-12T13:20:08+08:00",
+        "duration_sec": 20.05,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0428",
+        "cat_id": "C001",
+        "timestamp": "2026-12-12T16:11:59+08:00",
+        "duration_sec": 21.29,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0429",
+        "cat_id": "C001",
+        "timestamp": "2026-12-12T17:03:23+08:00",
+        "duration_sec": 15.65,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0430",
+        "cat_id": "C003",
+        "timestamp": "2026-12-12T18:22:15+08:00",
+        "duration_sec": 25.97,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0431",
+        "cat_id": "C002",
+        "timestamp": "2026-12-12T19:10:18+08:00",
+        "duration_sec": 10.51,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0432",
+        "cat_id": "C002",
+        "timestamp": "2026-12-12T20:37:59+08:00",
+        "duration_sec": 21.26,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0433",
+        "cat_id": "C002",
+        "timestamp": "2026-12-12T22:21:29+08:00",
+        "duration_sec": 24.42,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0434",
+        "cat_id": "C001",
+        "timestamp": "2026-12-13T05:25:39+08:00",
+        "duration_sec": 25.95,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0435",
+        "cat_id": "C002",
+        "timestamp": "2026-12-13T05:42:13+08:00",
+        "duration_sec": 15.63,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0436",
+        "cat_id": "C003",
+        "timestamp": "2026-12-13T05:57:14+08:00",
+        "duration_sec": 8.2,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0437",
+        "cat_id": "C001",
+        "timestamp": "2026-12-13T06:20:52+08:00",
+        "duration_sec": 26.18,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0438",
+        "cat_id": "C003",
+        "timestamp": "2026-12-13T08:44:02+08:00",
+        "duration_sec": 18.82,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0439",
+        "cat_id": "C001",
+        "timestamp": "2026-12-13T08:51:14+08:00",
+        "duration_sec": 23.36,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0440",
+        "cat_id": "C001",
+        "timestamp": "2026-12-13T11:51:28+08:00",
+        "duration_sec": 21.17,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0441",
+        "cat_id": "C002",
+        "timestamp": "2026-12-13T13:28:29+08:00",
+        "duration_sec": 21.59,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0442",
+        "cat_id": "C001",
+        "timestamp": "2026-12-13T14:56:25+08:00",
+        "duration_sec": 19.88,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0443",
+        "cat_id": "C001",
+        "timestamp": "2026-12-13T16:15:47+08:00",
+        "duration_sec": 23.93,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0444",
+        "cat_id": "C002",
+        "timestamp": "2026-12-13T16:45:33+08:00",
+        "duration_sec": 25.95,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0445",
+        "cat_id": "C001",
+        "timestamp": "2026-12-13T18:15:48+08:00",
+        "duration_sec": 28.26,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0446",
+        "cat_id": "C001",
+        "timestamp": "2026-12-13T19:28:11+08:00",
+        "duration_sec": 19.5,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0447",
+        "cat_id": "C002",
+        "timestamp": "2026-12-13T20:46:59+08:00",
+        "duration_sec": 27.11,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0448",
+        "cat_id": "C003",
+        "timestamp": "2026-12-13T20:54:56+08:00",
+        "duration_sec": 20.93,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0449",
+        "cat_id": "C001",
+        "timestamp": "2026-12-14T02:51:06+08:00",
+        "duration_sec": 27.56,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0450",
+        "cat_id": "C001",
+        "timestamp": "2026-12-14T03:53:41+08:00",
+        "duration_sec": 21.72,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0451",
+        "cat_id": "C002",
+        "timestamp": "2026-12-14T06:13:11+08:00",
+        "duration_sec": 25.38,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0452",
+        "cat_id": "C002",
+        "timestamp": "2026-12-14T06:17:40+08:00",
+        "duration_sec": 19.72,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0453",
+        "cat_id": "C002",
+        "timestamp": "2026-12-14T07:00:25+08:00",
+        "duration_sec": 15.1,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0454",
+        "cat_id": "C003",
+        "timestamp": "2026-12-14T07:15:02+08:00",
+        "duration_sec": 22.25,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0455",
+        "cat_id": "C002",
+        "timestamp": "2026-12-14T07:57:16+08:00",
+        "duration_sec": 15.2,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0456",
+        "cat_id": "C001",
+        "timestamp": "2026-12-14T12:15:30+08:00",
+        "duration_sec": 17.18,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0457",
+        "cat_id": "C003",
+        "timestamp": "2026-12-14T14:49:31+08:00",
+        "duration_sec": 20.18,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0458",
+        "cat_id": "C003",
+        "timestamp": "2026-12-14T17:20:00+08:00",
+        "duration_sec": 16.62,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0459",
+        "cat_id": "C002",
+        "timestamp": "2026-12-14T18:40:11+08:00",
+        "duration_sec": 13.82,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0460",
+        "cat_id": "C002",
+        "timestamp": "2026-12-14T20:58:15+08:00",
+        "duration_sec": 26.71,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0461",
+        "cat_id": "C002",
+        "timestamp": "2026-12-14T22:45:24+08:00",
+        "duration_sec": 17.73,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0462",
+        "cat_id": "C002",
+        "timestamp": "2026-12-15T04:08:23+08:00",
+        "duration_sec": 24.84,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0463",
+        "cat_id": "C003",
+        "timestamp": "2026-12-15T06:54:22+08:00",
+        "duration_sec": 18.45,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0464",
+        "cat_id": "C002",
+        "timestamp": "2026-12-15T07:53:31+08:00",
+        "duration_sec": 23.61,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0465",
+        "cat_id": "C002",
+        "timestamp": "2026-12-15T09:14:11+08:00",
+        "duration_sec": 11.81,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0466",
+        "cat_id": "C002",
+        "timestamp": "2026-12-15T10:26:28+08:00",
+        "duration_sec": 15.63,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0467",
+        "cat_id": "C001",
+        "timestamp": "2026-12-15T13:01:19+08:00",
+        "duration_sec": 20.95,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0468",
+        "cat_id": "C002",
+        "timestamp": "2026-12-15T16:21:59+08:00",
+        "duration_sec": 21.72,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0469",
+        "cat_id": "C001",
+        "timestamp": "2026-12-15T19:28:50+08:00",
+        "duration_sec": 25.43,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0470",
+        "cat_id": "C001",
+        "timestamp": "2026-12-15T20:09:00+08:00",
+        "duration_sec": 25.51,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0471",
+        "cat_id": "C001",
+        "timestamp": "2026-12-16T01:09:06+08:00",
+        "duration_sec": 25.89,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0472",
+        "cat_id": "C001",
+        "timestamp": "2026-12-16T02:29:27+08:00",
+        "duration_sec": 25.84,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0473",
+        "cat_id": "C002",
+        "timestamp": "2026-12-16T06:10:11+08:00",
+        "duration_sec": 28.59,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0474",
+        "cat_id": "C001",
+        "timestamp": "2026-12-16T06:36:02+08:00",
+        "duration_sec": 24.24,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0475",
+        "cat_id": "C001",
+        "timestamp": "2026-12-16T07:05:34+08:00",
+        "duration_sec": 10.76,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0476",
+        "cat_id": "C002",
+        "timestamp": "2026-12-16T07:16:08+08:00",
+        "duration_sec": 19.49,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0477",
+        "cat_id": "C003",
+        "timestamp": "2026-12-16T07:17:45+08:00",
+        "duration_sec": 21.1,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0478",
+        "cat_id": "C002",
+        "timestamp": "2026-12-16T08:11:47+08:00",
+        "duration_sec": 29.15,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0479",
+        "cat_id": "C002",
+        "timestamp": "2026-12-16T10:55:13+08:00",
+        "duration_sec": 16.93,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0480",
+        "cat_id": "C002",
+        "timestamp": "2026-12-16T19:58:05+08:00",
+        "duration_sec": 14.59,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0481",
+        "cat_id": "C002",
+        "timestamp": "2026-12-16T20:38:15+08:00",
+        "duration_sec": 19.69,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0482",
+        "cat_id": "C001",
+        "timestamp": "2026-12-16T21:05:00+08:00",
+        "duration_sec": 21.06,
+        "is_simulated": true
+    },
+    {
+        "event_id": "E0483",
+        "cat_id": "C003",
+        "timestamp": "2026-12-16T22:02:30+08:00",
+        "duration_sec": 26.18,
+        "is_simulated": true
+    }
+]

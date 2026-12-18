@@ -1,0 +1,86 @@
+﻿chunk_id,doc_id,chunk_index,title,category,source,source_url,language,content,token_count,is_demo
+DOC_001_CHUNK_001,DOC_001,1,貓咪的水分攝取需求,hydration,Cornell Feline Health Center | Hydration,https://www.vet.cornell.edu/departments-centers-and-institutes/cornell-feline-health-center/health-information/feline-health-topics/hydration,zh-TW,"貓咪的水分來源包括主動飲水與食物中的水分。
+評估水分攝取時，不能只觀察水碗中的消耗量。",56,False
+DOC_002_CHUNK_001,DOC_002,1,影響貓咪飲水行為的因素,hydration,Cornell Feline Health Center | Hydration,https://www.vet.cornell.edu/departments-centers-and-institutes/cornell-feline-health-center/health-information/feline-health-topics/hydration,zh-TW,"飲食、身體不適及取得飲水資源的難易程度，
+都可能影響貓咪的飲水行為。",48,False
+DOC_003_CHUNK_001,DOC_003,1,提升貓咪飲水意願的方法,hydration,Cornell Feline Health Center | Hydration,https://www.vet.cornell.edu/departments-centers-and-institutes/cornell-feline-health-center/health-information/feline-health-topics/hydration,zh-TW,"提供容易取得的新鮮飲水，並依照個別貓咪的偏好
+嘗試不同飲水方式，有助於鼓勵飲水。",61,False
+DOC_004_CHUNK_001,DOC_004,1,飲水行為與實際飲水量的差異,hydration,MeowCare AI | System Specification V0.1,,zh-TW,"MeowCare 使用影像辨識記錄貓咪的飲水事件、
+飲水次數及每次飲水時長。
+
+飲水時長屬於行為觀察指標，而非直接測量的
+液體體積。不同貓咪的飲水速度、姿勢與行為
+可能不同，因此不能將飲水秒數直接換算成毫升。
+
+系統可以比較同一隻貓咪不同期間的飲水行為，
+但不能僅憑飲水次數或時長判斷水分攝取是否充足，
+也不能據此診斷疾病。",214,False
+DOC_005_CHUNK_001,DOC_005,1,貓咪脫水的常見觀察指標,hydration,Cornell Feline Health Center | Hydration,https://www.vet.cornell.edu/departments-centers-and-institutes/cornell-feline-health-center/health-information/feline-health-topics/hydration,zh-TW,"精神不佳、食慾下降及口腔黏膜乾燥可能與脫水有關。
+若懷疑貓咪脫水，應儘速聯繫獸醫。",79,False
+DOC_007_CHUNK_001,DOC_007,1,水碗形狀與個別飲水偏好,drinking_environment,International Cat Care | Managing the Cat That Won't Eat,https://icatcare.org/resources/cat-carer-guide-managing-the-cat-that-wont-eat.pdf,zh-TW,"部分貓咪偏好較寬且淺的水碗。
+水碗選擇應考量個別貓咪的使用習慣，
+而非假設所有貓咪都有相同偏好。",75,False
+DOC_008_CHUNK_001,DOC_008,1,水碗位置與環境配置,drinking_environment,International Cat Care | Managing the Cat That Won't Eat,https://icatcare.org/resources/cat-carer-guide-managing-the-cat-that-wont-eat.pdf,zh-TW,"飲水位置應讓貓咪能安心觀察周遭環境。
+可嘗試將水碗與食物分開放置，
+並觀察貓咪對不同位置的接受程度。",74,False
+DOC_009_CHUNK_001,DOC_009,1,流動水與寵物飲水機,drinking_environment,Cornell Feline Health Center | Hydration,https://www.vet.cornell.edu/departments-centers-and-institutes/cornell-feline-health-center/health-information/feline-health-topics/hydration,zh-TW,"部分貓咪較願意使用流動式飲水設備，
+但飲水機並非所有貓咪的必要用品。",48,False
+DOC_010_CHUNK_001,DOC_010,1,飲水容器的清潔與維護,drinking_environment,International Cat Care | Encouraging Your Cat to Drink,https://icatcare.org/resources/cat-carer-guide-encouraging-your-cat-to-drink.pdf,zh-TW,"每日更換新鮮飲水並定期清洗容器，
+有助於維持飲水衛生。",38,False
+DOC_012_CHUNK_001,DOC_012,1,多貓家庭的資源配置原則,multi_cat,FelineVMA | Chronic Pain Toolkit - Patient Support,https://catvets.com/resource/chronic-pain-toolkit-patient-support/,zh-TW,"多貓家庭可採用每隻貓一個飲水來源，
+再增加一個備用飲水來源的配置方式。
+
+飲水點應分散於不同位置，
+而不是將所有水碗集中在同一區域。",81,False
+DOC_013_CHUNK_001,DOC_013,1,資源競爭與守碗行為,multi_cat,International Cat Care | Managing the Cat That Won't Eat,https://icatcare.org/resources/cat-carer-guide-managing-the-cat-that-wont-eat.pdf,zh-TW,"較強勢的貓咪可能限制其他貓咪接近飲水資源。
+增加彼此分離的飲水點，
+可以降低單一資源遭到占據所造成的影響。",74,False
+DOC_014_CHUNK_001,DOC_014,1,多貓家庭的飲水點配置,multi_cat,International Cat Care | Encouraging Your Cat to Drink,https://icatcare.org/resources/cat-carer-guide-encouraging-your-cat-to-drink.pdf,zh-TW,"家中應提供足夠且容易抵達的飲水點。
+多貓家庭可依貓咪數量增加飲水來源。",52,False
+DOC_016_CHUNK_001,DOC_016,1,乾飼料與濕食的水分差異,nutrition,International Cat Care | Encouraging Your Cat to Drink,https://icatcare.org/resources/cat-carer-guide-encouraging-your-cat-to-drink.pdf,zh-TW,"濕食通常含有較多水分，
+因此食物也是貓咪水分攝取的重要來源。",40,False
+DOC_017_CHUNK_001,DOC_017,1,飲食型態與主動飲水行為,nutrition,Cornell Feline Health Center | Hydration,https://www.vet.cornell.edu/departments-centers-and-institutes/cornell-feline-health-center/health-information/feline-health-topics/hydration,zh-TW,"食用濕食的貓咪可能較少主動飲水。
+飲水行為應搭配飲食型態共同評估。",54,False
+DOC_021_CHUNK_001,DOC_021,1,飲水行為的長期趨勢分析,health_observation,MeowCare AI | System Specification V0.1,,zh-TW,"MeowCare 可透過每日飲水次數、累積飲水時長
+及平均單次飲水時長，建立個別貓咪的行為紀錄。
+
+進行期間比較時，應優先使用同一隻貓咪的
+歷史資料作為參考基準。
+
+系統可以比較最近七天與前七天的平均表現，
+並描述變化方向及變化幅度。
+
+統計變化僅代表監測紀錄中的行為差異，
+不代表疾病發生機率，也不等同於臨床異常。
+
+若有效監測天數不足，系統應說明資料限制，
+避免產生過度確定的結論。",264,False
+DOC_022_CHUNK_001,DOC_022,1,排尿行為與貓砂盆觀察,health_observation,Cornell Feline Health Center | Feline Lower Urinary Tract Disease,https://www.vet.cornell.edu/departments-centers-and-institutes/cornell-feline-health-center/health-information/feline-health-topics/feline-lower-urinary-tract-disease,zh-TW,"排尿困難、頻繁嘗試排尿或尿液帶血，
+都是需要留意的泌尿道異常表現。",50,False
+DOC_024_CHUNK_001,DOC_024,1,高齡貓咪的居家照護,health_observation,FelineVMA | Chronic Pain Toolkit - Patient Support,https://catvets.com/resource/chronic-pain-toolkit-patient-support/,zh-TW,"對於活動不便的貓咪，
+應降低取得飲水與其他生活資源的難度，
+並依照活動能力調整居家配置。",59,False
+DOC_025_CHUNK_001,DOC_025,1,飲水變化與慢性腎臟疾病照護,veterinary_care,Cornell Feline Health Center | Chronic Kidney Disease,https://www.vet.cornell.edu/departments-centers-and-institutes/cornell-feline-health-center/health-information/feline-health-topics/chronic-kidney-disease,zh-TW,"慢性腎臟疾病可能影響貓咪的水分平衡。
+已確診的貓咪應依照獸醫制定的計畫進行照護，
+不宜自行調整治療方式。",83,False
+DOC_027_CHUNK_001,DOC_027,1,泌尿道異常與緊急警訊,veterinary_care,Cornell Feline Health Center | Feline Lower Urinary Tract Disease,https://www.vet.cornell.edu/departments-centers-and-institutes/cornell-feline-health-center/health-information/feline-health-topics/feline-lower-urinary-tract-disease,zh-TW,"若貓咪反覆嘗試排尿卻幾乎沒有尿液，
+可能涉及尿道阻塞，應立即接受獸醫處置。
+不應等待飲水紀錄分析結果才決定是否就醫。",91,False
+DOC_029_CHUNK_001,DOC_029,1,飲水監測資料缺失與分析限制,general_care,MeowCare AI | System Specification V0.1,,zh-TW,"MeowCare 將每日監測狀態分為完整監測、
+部分監測、設備離線及監測資訊缺失。
+
+設備離線或監測資訊缺失時，
+沒有飲水事件紀錄不代表貓咪沒有喝水。
+
+部分監測日的事件數量與累積時長，
+可能低於實際發生的飲水行為。
+
+系統預設使用完整監測日進行平均值計算
+及期間比較，並揭露有效監測天數。
+
+若完整監測日不足，應降低分析結論的確定性。
+所有模擬資料亦須明確標示，
+不得將模擬結果描述為真實健康監測結果。",283,False
+DOC_030_CHUNK_001,DOC_030,1,居家環境與貓咪生活品質,general_care,FelineVMA / AAFP / ISFM | 2013 Environmental Needs Guidelines,https://catvets.com/resource/aafp-isfm-environmental-needs-guidelines/,zh-TW,"貓咪的環境需求與身心健康及行為表現有關。
+飼主應重視居家環境是否符合貓咪的自然需求，
+而不只是提供基本食物與飲水。",81,False

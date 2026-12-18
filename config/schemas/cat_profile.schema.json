@@ -1,0 +1,59 @@
+{
+    "additionalProperties": false,
+    "properties": {
+        "cat_id": {
+            "pattern": "^C\\d{3,}$",
+            "title": "Cat Id",
+            "type": "string"
+        },
+        "name": {
+            "minLength": 1,
+            "title": "Name",
+            "type": "string"
+        },
+        "age_years": {
+            "minimum": 0,
+            "title": "Age Years",
+            "type": "number"
+        },
+        "weight_kg": {
+            "exclusiveMinimum": 0,
+            "title": "Weight Kg",
+            "type": "number"
+        },
+        "sex": {
+            "default": "unknown",
+            "enum": [
+                "male",
+                "female",
+                "unknown"
+            ],
+            "title": "Sex",
+            "type": "string"
+        },
+        "diet_type": {
+            "default": "unknown",
+            "enum": [
+                "dry",
+                "wet",
+                "mixed",
+                "unknown"
+            ],
+            "title": "Diet Type",
+            "type": "string"
+        },
+        "is_simulated": {
+            "default": true,
+            "title": "Is Simulated",
+            "type": "boolean"
+        }
+    },
+    "required": [
+        "cat_id",
+        "name",
+        "age_years",
+        "weight_kg"
+    ],
+    "title": "CatProfile",
+    "type": "object"
+}

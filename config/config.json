@@ -1,0 +1,66 @@
+{
+    "project": {
+        "name": "MeowCare AI",
+        "version": "1.0.0",
+        "language": "zh-TW",
+        "timezone": "Asia/Taipei",
+        "random_seed": 42
+    },
+    "llm": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b",
+        "temperature": 0.2,
+        "max_output_tokens": 4096,
+        "timeout_sec": 60,
+        "max_retries": 2
+    },
+    "embedding": {
+        "model": "google/embeddinggemma-300m",
+        "normalize_embeddings": true,
+        "batch_size": 16
+    },
+    "chunking": {
+        "chunk_size": 400,
+        "chunk_overlap": 80,
+        "tokenizer": "cl100k_base"
+    },
+    "retrieval": {
+        "use_query_rewriting": true,
+        "use_dense_retrieval": true,
+        "use_sparse_retrieval": true,
+        "use_reranking": true,
+        "dense_top_k": 10,
+        "sparse_top_k": 10,
+        "rrf_k": 60,
+        "rerank_top_k": 15,
+        "final_top_k": 5
+    },
+    "reranker": {
+        "model": "BAAI/bge-reranker-v2-m3",
+        "batch_size": 8,
+        "max_length": 1024
+    },
+    "agent": {
+        "max_tool_calls": 8,
+        "max_graph_steps": 30,
+        "max_retrieval_retries": 1,
+        "max_history_turns": 6,
+        "enable_evidence_validation": false
+    },
+    "simulation": {
+        "is_simulated": true,
+        "num_cats": 3,
+        "num_days": 30,
+        "start_date": "2026-11-17",
+        "end_date": "2026-12-16",
+        "reference_date": "2026-12-16",
+        "min_duration_sec": 3,
+        "max_duration_sec": 120
+    },
+    "logging": {
+        "enabled": true,
+        "show_execution_time": true,
+        "show_retrieval_results": true,
+        "show_tool_calls": true
+    }
+}

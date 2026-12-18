@@ -1,0 +1,99 @@
+{
+    "additionalProperties": false,
+    "properties": {
+        "doc_id": {
+            "pattern": "^DOC_\\d{3,}$",
+            "title": "Doc Id",
+            "type": "string"
+        },
+        "title": {
+            "minLength": 1,
+            "title": "Title",
+            "type": "string"
+        },
+        "category": {
+            "enum": [
+                "hydration",
+                "drinking_environment",
+                "multi_cat",
+                "nutrition",
+                "health_observation",
+                "veterinary_care",
+                "general_care"
+            ],
+            "title": "Category",
+            "type": "string"
+        },
+        "source": {
+            "minLength": 1,
+            "title": "Source",
+            "type": "string"
+        },
+        "source_url": {
+            "anyOf": [
+                {
+                    "format": "uri",
+                    "maxLength": 2083,
+                    "minLength": 1,
+                    "type": "string"
+                },
+                {
+                    "type": "null"
+                }
+            ],
+            "default": null,
+            "title": "Source Url"
+        },
+        "language": {
+            "default": "zh-TW",
+            "enum": [
+                "zh-TW",
+                "en"
+            ],
+            "title": "Language",
+            "type": "string"
+        },
+        "content": {
+            "minLength": 1,
+            "title": "Content",
+            "type": "string"
+        },
+        "accessed_date": {
+            "anyOf": [
+                {
+                    "format": "date",
+                    "type": "string"
+                },
+                {
+                    "type": "null"
+                }
+            ],
+            "default": null,
+            "title": "Accessed Date"
+        },
+        "content_type": {
+            "default": "summary",
+            "enum": [
+                "original",
+                "summary",
+                "translation"
+            ],
+            "title": "Content Type",
+            "type": "string"
+        },
+        "is_demo": {
+            "default": false,
+            "title": "Is Demo",
+            "type": "boolean"
+        }
+    },
+    "required": [
+        "doc_id",
+        "title",
+        "category",
+        "source",
+        "content"
+    ],
+    "title": "KnowledgeDocument",
+    "type": "object"
+}

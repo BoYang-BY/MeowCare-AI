@@ -1,0 +1,15 @@
+{
+    "data_version": "1.0.0",
+    "is_simulated": true,
+    "monitoring_mode": "full_monitoring_assumption",
+    "monitoring_status_enabled": false,
+    "simulation_start_date": "2026-11-17",
+    "simulation_end_date": "2026-12-16",
+    "reference_date": "2026-12-16",
+    "timezone": "Asia/Taipei",
+    "duration_unit": "seconds",
+    "water_volume_available": false,
+    "zero_event_day_policy": "zero_observed_events_within_simulation_period",
+    "outside_simulation_period_policy": "data_unavailable",
+    "clinical_diagnosis_supported": false
+}

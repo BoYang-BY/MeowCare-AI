@@ -1,0 +1,9 @@
+{
+  "version": "2.0.0",
+  "api_max_attempts": 3,
+  "api_base_delay": 5,
+  "api_max_delay": 60,
+  "temporal_normalization": true,
+  "error_aware_routing": true,
+  "preserve_v1_results": true
+}

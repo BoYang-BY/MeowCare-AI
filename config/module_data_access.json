@@ -1,0 +1,14 @@
+{
+    "rag": {
+        "knowledge_chunks": "data/knowledge/chunks/knowledge_chunks.json",
+        "processed_documents": "data/knowledge/processed/processed_documents.json",
+        "data_policy": "config/data_policy.json"
+    },
+    "agent": {
+        "cat_profiles": "data/structured/cats.json",
+        "cat_profiles_csv": "data/structured/cats.csv",
+        "drinking_events": "data/structured/drinking_events.json",
+        "drinking_events_csv": "data/structured/drinking_events.csv",
+        "data_policy": "config/data_policy.json"
+    }
+}

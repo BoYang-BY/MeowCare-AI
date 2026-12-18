@@ -1,0 +1,353 @@
+[
+  {
+    "type": "function",
+    "function": {
+      "name": "list_cats",
+      "description": "查詢系統內所有貓咪的名稱與識別代碼。",
+      "parameters": {
+        "additionalProperties": false,
+        "properties": {},
+        "title": "list_cats_Input",
+        "type": "object"
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "get_cat_profile",
+      "description": "查詢指定貓咪的年齡、體重、性別及飲食型態。",
+      "parameters": {
+        "additionalProperties": false,
+        "properties": {
+          "cat_identifier": {
+            "description": "貓咪名稱或 ID，例如橘橘或 C002。",
+            "title": "Cat Identifier",
+            "type": "string"
+          }
+        },
+        "required": [
+          "cat_identifier"
+        ],
+        "title": "get_cat_profile_Input",
+        "type": "object"
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "get_drinking_records",
+      "description": "查詢指定貓咪與日期期間的原始飲水事件。支援相對日期與明確日期，明細可能受到回傳筆數限制。",
+      "parameters": {
+        "additionalProperties": false,
+        "properties": {
+          "cat_identifier": {
+            "description": "貓咪名稱或 ID，例如橘橘或 C002。",
+            "title": "Cat Identifier",
+            "type": "string"
+          },
+          "start_date": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "起始日期，YYYY-MM-DD 格式。",
+            "title": "Start Date"
+          },
+          "end_date": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "結束日期，YYYY-MM-DD 格式，包含當天。",
+            "title": "End Date"
+          },
+          "recent_days": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "以模擬參考日期為基準的最近天數。",
+            "title": "Recent Days"
+          },
+          "limit": {
+            "default": 20,
+            "description": "最多回傳的飲水事件明細筆數。",
+            "title": "Limit",
+            "type": "integer"
+          }
+        },
+        "required": [
+          "cat_identifier"
+        ],
+        "title": "get_drinking_records_Input",
+        "type": "object"
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "calculate_statistics",
+      "description": "使用完整原始飲水事件計算指定期間的統計數據，包含飲水次數、累積時長、每日平均及單次平均。",
+      "parameters": {
+        "additionalProperties": false,
+        "properties": {
+          "cat_identifier": {
+            "description": "貓咪名稱或 ID，例如橘橘或 C002。",
+            "title": "Cat Identifier",
+            "type": "string"
+          },
+          "start_date": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "起始日期，YYYY-MM-DD 格式。",
+            "title": "Start Date"
+          },
+          "end_date": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "結束日期，YYYY-MM-DD 格式，包含當天。",
+            "title": "End Date"
+          },
+          "recent_days": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "以模擬參考日期為基準的最近天數。",
+            "title": "Recent Days"
+          }
+        },
+        "required": [
+          "cat_identifier"
+        ],
+        "title": "calculate_statistics_Input",
+        "type": "object"
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "compare_periods",
+      "description": "比較指定貓咪的兩個等長期間，計算飲水行為指標的絕對變化及百分比變化。",
+      "parameters": {
+        "additionalProperties": false,
+        "properties": {
+          "cat_identifier": {
+            "description": "貓咪名稱或 ID，例如橘橘或 C002。",
+            "title": "Cat Identifier",
+            "type": "string"
+          },
+          "recent_days": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "以模擬參考日期為基準的最近天數。",
+            "title": "Recent Days"
+          },
+          "previous_start_date": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "日期格式為 YYYY-MM-DD。",
+            "title": "Previous Start Date"
+          },
+          "previous_end_date": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "日期格式為 YYYY-MM-DD。",
+            "title": "Previous End Date"
+          },
+          "recent_start_date": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "日期格式為 YYYY-MM-DD。",
+            "title": "Recent Start Date"
+          },
+          "recent_end_date": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "日期格式為 YYYY-MM-DD。",
+            "title": "Recent End Date"
+          }
+        },
+        "required": [
+          "cat_identifier"
+        ],
+        "title": "compare_periods_Input",
+        "type": "object"
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "generate_trend_chart",
+      "description": "產生指定貓咪的每日飲水次數與飲水時長趨勢圖，支援七日移動平均。",
+      "parameters": {
+        "additionalProperties": false,
+        "properties": {
+          "cat_identifier": {
+            "description": "貓咪名稱或 ID，例如橘橘或 C002。",
+            "title": "Cat Identifier",
+            "type": "string"
+          },
+          "start_date": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "起始日期，YYYY-MM-DD 格式。",
+            "title": "Start Date"
+          },
+          "end_date": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "結束日期，YYYY-MM-DD 格式，包含當天。",
+            "title": "End Date"
+          },
+          "recent_days": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "以模擬參考日期為基準的最近天數。",
+            "title": "Recent Days"
+          },
+          "metric": {
+            "default": "both",
+            "description": "圖表指標：events、duration 或 both。",
+            "title": "Metric",
+            "type": "string"
+          },
+          "show_moving_average": {
+            "default": true,
+            "description": "是否顯示七日移動平均。",
+            "title": "Show Moving Average",
+            "type": "boolean"
+          }
+        },
+        "required": [
+          "cat_identifier"
+        ],
+        "title": "generate_trend_chart_Input",
+        "type": "object"
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "search_knowledge",
+      "description": "透過 Advanced RAG 檢索貓咪照護知識，回傳候選文件及來源，不直接生成回答。",
+      "parameters": {
+        "additionalProperties": false,
+        "properties": {
+          "query": {
+            "description": "需要檢索的貓咪照護知識問題。",
+            "title": "Query",
+            "type": "string"
+          },
+          "top_k": {
+            "default": 5,
+            "description": "最多回傳的候選知識文件數，介於 1 至 5。",
+            "title": "Top K",
+            "type": "integer"
+          }
+        },
+        "required": [
+          "query"
+        ],
+        "title": "search_knowledge_Input",
+        "type": "object"
+      }
+    }
+  }
+]

@@ -1,0 +1,17 @@
+{
+  "version": "1.1.0",
+  "enable_evidence_validation": true,
+  "enable_numerical_validation": true,
+  "enable_temporal_validation": true,
+  "enable_safety_guardrails": true,
+  "allow_rounding": true,
+  "validation_method": "deterministic_rules",
+  "llm_judge_enabled": false,
+  "semantic_support_verified": false,
+  "water_volume_available": false,
+  "clinical_diagnosis_supported": false,
+  "failure_policy": "safe_fallback",
+  "warning_policy": "append_limitation",
+  "citation_position_normalization": true,
+  "public_state_normalization": true
+}

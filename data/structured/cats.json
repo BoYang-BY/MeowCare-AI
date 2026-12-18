@@ -1,0 +1,29 @@
+[
+    {
+        "cat_id": "C001",
+        "name": "咪咪",
+        "age_years": 3.0,
+        "weight_kg": 4.2,
+        "sex": "female",
+        "diet_type": "mixed",
+        "is_simulated": true
+    },
+    {
+        "cat_id": "C002",
+        "name": "橘橘",
+        "age_years": 5.0,
+        "weight_kg": 5.6,
+        "sex": "male",
+        "diet_type": "dry",
+        "is_simulated": true
+    },
+    {
+        "cat_id": "C003",
+        "name": "小白",
+        "age_years": 2.0,
+        "weight_kg": 3.8,
+        "sex": "female",
+        "diet_type": "wet",
+        "is_simulated": true
+    }
+]

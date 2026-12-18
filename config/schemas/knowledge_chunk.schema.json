@@ -1,0 +1,94 @@
+{
+    "additionalProperties": false,
+    "properties": {
+        "chunk_id": {
+            "pattern": "^DOC_\\d{3,}_CHUNK_\\d{3,}$",
+            "title": "Chunk Id",
+            "type": "string"
+        },
+        "doc_id": {
+            "pattern": "^DOC_\\d{3,}$",
+            "title": "Doc Id",
+            "type": "string"
+        },
+        "chunk_index": {
+            "minimum": 1,
+            "title": "Chunk Index",
+            "type": "integer"
+        },
+        "title": {
+            "minLength": 1,
+            "title": "Title",
+            "type": "string"
+        },
+        "category": {
+            "enum": [
+                "hydration",
+                "drinking_environment",
+                "multi_cat",
+                "nutrition",
+                "health_observation",
+                "veterinary_care",
+                "general_care"
+            ],
+            "title": "Category",
+            "type": "string"
+        },
+        "source": {
+            "minLength": 1,
+            "title": "Source",
+            "type": "string"
+        },
+        "source_url": {
+            "anyOf": [
+                {
+                    "format": "uri",
+                    "maxLength": 2083,
+                    "minLength": 1,
+                    "type": "string"
+                },
+                {
+                    "type": "null"
+                }
+            ],
+            "default": null,
+            "title": "Source Url"
+        },
+        "language": {
+            "default": "zh-TW",
+            "enum": [
+                "zh-TW",
+                "en"
+            ],
+            "title": "Language",
+            "type": "string"
+        },
+        "content": {
+            "minLength": 1,
+            "title": "Content",
+            "type": "string"
+        },
+        "token_count": {
+            "exclusiveMinimum": 0,
+            "title": "Token Count",
+            "type": "integer"
+        },
+        "is_demo": {
+            "default": false,
+            "title": "Is Demo",
+            "type": "boolean"
+        }
+    },
+    "required": [
+        "chunk_id",
+        "doc_id",
+        "chunk_index",
+        "title",
+        "category",
+        "source",
+        "content",
+        "token_count"
+    ],
+    "title": "KnowledgeChunk",
+    "type": "object"
+}

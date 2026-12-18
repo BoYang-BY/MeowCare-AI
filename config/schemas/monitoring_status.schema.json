@@ -1,0 +1,56 @@
+{
+    "additionalProperties": false,
+    "properties": {
+        "cat_id": {
+            "pattern": "^C\\d{3,}$",
+            "title": "Cat Id",
+            "type": "string"
+        },
+        "date": {
+            "format": "date",
+            "title": "Date",
+            "type": "string"
+        },
+        "status": {
+            "enum": [
+                "normal",
+                "partial",
+                "offline",
+                "missing"
+            ],
+            "title": "Status",
+            "type": "string"
+        },
+        "coverage_ratio": {
+            "anyOf": [
+                {
+                    "maximum": 1,
+                    "minimum": 0,
+                    "type": "number"
+                },
+                {
+                    "type": "null"
+                }
+            ],
+            "default": null,
+            "title": "Coverage Ratio"
+        },
+        "note": {
+            "default": "",
+            "title": "Note",
+            "type": "string"
+        },
+        "is_simulated": {
+            "default": true,
+            "title": "Is Simulated",
+            "type": "boolean"
+        }
+    },
+    "required": [
+        "cat_id",
+        "date",
+        "status"
+    ],
+    "title": "MonitoringStatus",
+    "type": "object"
+}

@@ -1,0 +1,39 @@
+{
+    "additionalProperties": false,
+    "properties": {
+        "event_id": {
+            "pattern": "^E\\d{4,}$",
+            "title": "Event Id",
+            "type": "string"
+        },
+        "cat_id": {
+            "pattern": "^C\\d{3,}$",
+            "title": "Cat Id",
+            "type": "string"
+        },
+        "timestamp": {
+            "format": "date-time",
+            "title": "Timestamp",
+            "type": "string"
+        },
+        "duration_sec": {
+            "maximum": 120,
+            "minimum": 3,
+            "title": "Duration Sec",
+            "type": "number"
+        },
+        "is_simulated": {
+            "default": true,
+            "title": "Is Simulated",
+            "type": "boolean"
+        }
+    },
+    "required": [
+        "event_id",
+        "cat_id",
+        "timestamp",
+        "duration_sec"
+    ],
+    "title": "DrinkingEvent",
+    "type": "object"
+}

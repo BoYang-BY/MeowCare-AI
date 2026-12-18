@@ -1,0 +1,243 @@
+{
+    "project_name": "MeowCare AI",
+    "data_version": "1.0.0",
+    "generated_at": "2026-12-16T15:51:30.052956+08:00",
+    "total_assets": 20,
+    "assets": [
+        {
+            "asset_name": "knowledge_chunks",
+            "relative_path": "data/knowledge/chunks/knowledge_chunks.json",
+            "format": "json",
+            "data_role": "application",
+            "purpose": "Advanced RAG 檢索資料",
+            "record_count": 21,
+            "file_size_bytes": 14319,
+            "sha256": "2f406f52a6dd0a038a31bec78bd4c796514e921b84ed2be89c39e12484fb7d87",
+            "allowed_modules": [
+                "rag"
+            ]
+        },
+        {
+            "asset_name": "processed_documents",
+            "relative_path": "data/knowledge/processed/processed_documents.json",
+            "format": "json",
+            "data_role": "application",
+            "purpose": "知識來源及完整文件追溯",
+            "record_count": 21,
+            "file_size_bytes": 13875,
+            "sha256": "9d6fa70b35c0774783457ad50bbd1666e02bb592d471cbc0c577d864d8beac22",
+            "allowed_modules": [
+                "rag"
+            ]
+        },
+        {
+            "asset_name": "cat_profiles",
+            "relative_path": "data/structured/cats.json",
+            "format": "json",
+            "data_role": "application",
+            "purpose": "貓咪基本資料",
+            "record_count": 3,
+            "file_size_bytes": 599,
+            "sha256": "30e5961c696c74d90a3ccd09f49d535990b77117edcd560ea1192c5ee1bcc0a4",
+            "allowed_modules": [
+                "agent"
+            ]
+        },
+        {
+            "asset_name": "cat_profiles_csv",
+            "relative_path": "data/structured/cats.csv",
+            "format": "csv",
+            "data_role": "application",
+            "purpose": "貓咪表格資料",
+            "record_count": 3,
+            "file_size_bytes": 170,
+            "sha256": "d3d67d3563c1dd1c2bf2b2fa65589d3cab24bf950f3b0fe005ca6fd6cd660fa2",
+            "allowed_modules": [
+                "agent"
+            ]
+        },
+        {
+            "asset_name": "drinking_events",
+            "relative_path": "data/structured/drinking_events.json",
+            "format": "json",
+            "data_role": "application",
+            "purpose": "正式飲水事件資料",
+            "record_count": 483,
+            "file_size_bytes": 85895,
+            "sha256": "d99e3743a968f69b537506a93480f7d0874e0cfa0170c70cb1334859a34f29ad",
+            "allowed_modules": [
+                "agent"
+            ]
+        },
+        {
+            "asset_name": "drinking_events_csv",
+            "relative_path": "data/structured/drinking_events.csv",
+            "format": "csv",
+            "data_role": "application",
+            "purpose": "飲水統計與分析",
+            "record_count": 483,
+            "file_size_bytes": 23158,
+            "sha256": "d0a621f8eb8e652989c6d7b3f8a3adaa1ebb90b3fee1827cdae7defe55f059bb",
+            "allowed_modules": [
+                "agent"
+            ]
+        },
+        {
+            "asset_name": "data_policy",
+            "relative_path": "config/data_policy.json",
+            "format": "json",
+            "data_role": "application",
+            "purpose": "資料使用規範",
+            "record_count": null,
+            "file_size_bytes": 551,
+            "sha256": "d0ee527d792dea13c24e4c933bce87327d7d9bf8cc13e8217790f2801737f91f",
+            "allowed_modules": [
+                "rag",
+                "agent"
+            ]
+        },
+        {
+            "asset_name": "raw_knowledge",
+            "relative_path": "data/knowledge/raw/knowledge_base.json",
+            "format": "json",
+            "data_role": "development",
+            "purpose": "原始知識文件",
+            "record_count": 21,
+            "file_size_bytes": 14299,
+            "sha256": "3bafe2e6487610fea4c172f129ff5cdcc9e3cdaa661656a3ea577acc8a83b1d3",
+            "allowed_modules": []
+        },
+        {
+            "asset_name": "source_registry",
+            "relative_path": "data/knowledge/raw/source_registry.json",
+            "format": "json",
+            "data_role": "development",
+            "purpose": "知識來源登錄",
+            "record_count": null,
+            "file_size_bytes": 2273,
+            "sha256": "cf4ce93d69130259ad6bf3c682a3be1cd64c96def2b06f4b3d65d82b3ba35abf",
+            "allowed_modules": []
+        },
+        {
+            "asset_name": "simulation_profiles",
+            "relative_path": "config/simulation_profiles.json",
+            "format": "json",
+            "data_role": "development",
+            "purpose": "模擬行為參數",
+            "record_count": null,
+            "file_size_bytes": 914,
+            "sha256": "c2db8d605ba8c3f1ed186fe040263de96334b54d26a6405d170f8f11628ee07f",
+            "allowed_modules": []
+        },
+        {
+            "asset_name": "event_generation_config",
+            "relative_path": "config/event_generation_config.json",
+            "format": "json",
+            "data_role": "development",
+            "purpose": "飲水事件生成設定",
+            "record_count": null,
+            "file_size_bytes": 861,
+            "sha256": "9a59d6d26c3bc00521519f6b67755d3b2854f301268dea494b3dd5c10fd0a5db",
+            "allowed_modules": []
+        },
+        {
+            "asset_name": "full_simulation_events",
+            "relative_path": "data/structured/drinking_events_full.json",
+            "format": "json",
+            "data_role": "development",
+            "purpose": "完整原始模擬事件",
+            "record_count": 483,
+            "file_size_bytes": 85895,
+            "sha256": "d99e3743a968f69b537506a93480f7d0874e0cfa0170c70cb1334859a34f29ad",
+            "allowed_modules": []
+        },
+        {
+            "asset_name": "full_simulation_events_csv",
+            "relative_path": "data/structured/drinking_events_full.csv",
+            "format": "csv",
+            "data_role": "development",
+            "purpose": "原始模擬事件表格",
+            "record_count": 483,
+            "file_size_bytes": 23158,
+            "sha256": "f7b0f4a19d72564c15e48d230b7d85ebbe759f4a8ba923471b4fabae0f12502a",
+            "allowed_modules": []
+        },
+        {
+            "asset_name": "daily_simulation_summary",
+            "relative_path": "outputs/reports/simulation_daily_summary.csv",
+            "format": "csv",
+            "data_role": "evaluation",
+            "purpose": "每日模擬統計",
+            "record_count": 90,
+            "file_size_bytes": 6771,
+            "sha256": "cc1a5ca8d9f47975ae1d56fa899feaa1c9ac41cd9b8344f1875ca6d1767b2c0d",
+            "allowed_modules": []
+        },
+        {
+            "asset_name": "simulation_behavior_summary",
+            "relative_path": "outputs/reports/simulation_behavior_summary.csv",
+            "format": "csv",
+            "data_role": "evaluation",
+            "purpose": "模擬行為驗證",
+            "record_count": 3,
+            "file_size_bytes": 579,
+            "sha256": "ca9fd4ce41f68e26cc01e1745a348b584c09fe0f41e89f4c7dfcb3c997909a21",
+            "allowed_modules": []
+        },
+        {
+            "asset_name": "eda_overview",
+            "relative_path": "outputs/reports/eda_dataset_overview.json",
+            "format": "json",
+            "data_role": "evaluation",
+            "purpose": "整體資料摘要",
+            "record_count": null,
+            "file_size_bytes": 361,
+            "sha256": "77228b831081b92764fe0f7fdf438ff288dfe30d4029466274bf8a52602c1449",
+            "allowed_modules": []
+        },
+        {
+            "asset_name": "eda_individual_summary",
+            "relative_path": "outputs/reports/eda_individual_summary.csv",
+            "format": "csv",
+            "data_role": "evaluation",
+            "purpose": "個體統計測試基準",
+            "record_count": 3,
+            "file_size_bytes": 629,
+            "sha256": "bf3827e1921e97d085cda4955252a374f335a139713eb64fc122461a1320ec81",
+            "allowed_modules": []
+        },
+        {
+            "asset_name": "eda_period_comparison",
+            "relative_path": "outputs/reports/eda_period_comparison.csv",
+            "format": "csv",
+            "data_role": "evaluation",
+            "purpose": "期間比較測試基準",
+            "record_count": 3,
+            "file_size_bytes": 690,
+            "sha256": "b9ac15432f53fc2742335e4e6d3a5e52825d9f1b6a7312bf7b290176fb1969cc",
+            "allowed_modules": []
+        },
+        {
+            "asset_name": "phase_1_6_validation",
+            "relative_path": "tests/phase_1_6_validation.json",
+            "format": "json",
+            "data_role": "evaluation",
+            "purpose": "飲水事件生成驗證",
+            "record_count": null,
+            "file_size_bytes": 1156,
+            "sha256": "8994a2ef8d4f5ab9d9d8e8b03622bcfa7b343790243f6ed6dc0e417763c16023",
+            "allowed_modules": []
+        },
+        {
+            "asset_name": "phase_1_7_validation",
+            "relative_path": "tests/phase_1_7_validation.json",
+            "format": "json",
+            "data_role": "evaluation",
+            "purpose": "Agent 資料支援能力驗證",
+            "record_count": null,
+            "file_size_bytes": 565,
+            "sha256": "14b3327de057ae5b08decb5a8448b5f8ba9b047c914de81cb6fdc09869040af5",
+            "allowed_modules": []
+        }
+    ]
+}
